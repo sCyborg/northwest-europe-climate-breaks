@@ -16,3 +16,16 @@ The first recorded digest remains in `data_sources.json` under `sha256`; it is n
 `transport/u1988.nc`: one later read differed, followed by six independent reads matching the first digest. The five other listed files consistently produced their differing later digests in subsequent reads. Equal byte counts or modification times do not decide between the conflicting observations. The provenance issue remains open; no raw records are distributed.
 
 The derived scientific outputs, web-data payloads, and previously verified compact frozen replay are unchanged. The retained replay establishes reproducibility of the frozen computation against its own inputs, not an independent full raw-input replay. The ordinary full raw acquisition/staging proof now refuses disputed records. Resolving historical byte identity or establishing a new explicitly revised source snapshot is a separate task, and any newly recomputed outputs must be independently compared before release.
+
+## Current official provider response evidence (28 December 2026)
+
+A limited follow-up streamed two current official NOAA HTTPS objects without persisting raw responses. Both returned HTTP 200, exact byte counts and stable HTTP validators. These are current provider observations, **not historical-source identity proof**.
+
+| Relative retrieval path | HTTP | Bytes | Current official provider SHA-256 | ETag | Last-Modified (UTC) |
+|---|---:|---:|---|---|---|
+| `transport/u1988.nc` | 200 | 52,308,420 | `60a78afc2c4c9e6fb491457c1dd8fb77d27143f73de25011ee758414a799d035` | `31e29c4-5f54f7875c568` | 2023-02-22 20:09:15Z |
+| `origins/six.uwnd.2014.nc` | 200 | 563,088,231 | `a717c0f7a30a8e31e388d22f79d399a6735cdba296a0d2fa955525ae50f01b55` | `21900b67-5f49a1390406d` | 2023-02-13 19:44:33Z |
+
+The first current-provider response matches the first reported digest and six subsequent local reads of `transport/u1988.nc`, but not its differing interim digest. The second matches the later differing local observation for `origins/six.uwnd.2014.nc`, not its first reported digest. Four other official HEAD requests timed out; no follow-up GET was performed for those four, so current provider bytes remain unverified. A timeout does not establish permanent unavailability.
+
+Neither stable validators nor matching current bytes establish exactly what the original analysis read. All six historical identity flags, both sets of measured digests, the fail-closed historical raw-replay guard and derived-output checks remain unchanged. Current source recoverability may change again; verify bytes before reuse.

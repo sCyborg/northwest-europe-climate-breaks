@@ -1735,7 +1735,22 @@
       "historical_identity_status": "disputed",
       "later_observed_sha256": "51f36f720c6192e05ebe2be6a1647e60d5fa4552596c30246d773ef13ffc21bb",
       "later_observation": "One later read differed; six subsequent independent reads matched the originally recorded digest. Historical byte identity remains disputed.",
-      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced.",
+      "current_official_provider_observation": {
+        "sha256": "60a78afc2c4c9e6fb491457c1dd8fb77d27143f73de25011ee758414a799d035",
+        "bytes": 52308420,
+        "etag": "31e29c4-5f54f7875c568",
+        "last_modified_utc": "2023-02-22T20:09:15Z",
+        "matches": "first_reported_and_six_subsequent_local_reads_not_differing_interim",
+        "provider": "NOAA official HTTPS source URL recorded in this record",
+        "observed_date": "2026-12-28",
+        "http_status": 200,
+        "streamed_sha256": true,
+        "stable_validators_observed": true,
+        "raw_response_persisted": false,
+        "historical_identity_certified": false,
+        "limitation": "Current provider response evidence only; not proof of the exact source bytes used by the earlier historical computation."
+      }
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -9754,7 +9769,22 @@
       "historical_identity_status": "disputed",
       "later_observed_sha256": "a717c0f7a30a8e31e388d22f79d399a6735cdba296a0d2fa955525ae50f01b55",
       "later_observation": "Later independent reads consistently returned the alternate digest.",
-      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced.",
+      "current_official_provider_observation": {
+        "sha256": "a717c0f7a30a8e31e388d22f79d399a6735cdba296a0d2fa955525ae50f01b55",
+        "bytes": 563088231,
+        "etag": "21900b67-5f49a1390406d",
+        "last_modified_utc": "2023-02-13T19:44:33Z",
+        "matches": "differing_later_observation_not_first_reported",
+        "provider": "NOAA official HTTPS source URL recorded in this record",
+        "observed_date": "2026-12-28",
+        "http_status": 200,
+        "streamed_sha256": true,
+        "stable_validators_observed": true,
+        "raw_response_persisted": false,
+        "historical_identity_certified": false,
+        "limitation": "Current provider response evidence only; not proof of the exact source bytes used by the earlier historical computation."
+      }
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",

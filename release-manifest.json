@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "northwest-europe-climate-breaks",
-  "release": "research-2026-12-28-provenance-correction",
-  "parent_public_commit": "898fb74b8842412bfe5967aa1d94c073837095f7",
-  "parent_release_manifest_sha256": "bf136fc828b7fc587a49d8f3d982b4c815ab827a37d8527e6aa33a2fcae7963a",
+  "release": "research-2026-12-28-provider-evidence-addendum",
+  "parent_public_commit": "2482f1a8b6b59347b274b4e3e4da1c32497dbc78",
+  "parent_release_manifest_sha256": "7b673cdb8b5add293351dbe4676ce3663586a0f5ca94d17b57320fc07f861672",
   "code_license": "MIT; original project code only, source-specific notices and data rights separate",
   "source_inputs_recorded_sha256_observations": 519,
   "bulk_inputs_recorded_sha256_observations": 493,
@@ -13,25 +13,15 @@
   "bulk_inputs_disputed_historical_identity": 6,
   "historical_identity_correction": "docs/raw-provenance-discrepancies.md",
   "public_files_covered": 669,
-  "public_bytes_covered": 96580230,
+  "public_bytes_covered": 96583932,
   "manifest_exclusion": "This manifest lists all other public files; its own byte hash is recorded separately.",
   "changed_from_public_parent": [
-    "app.js",
     "data_sources.json",
-    "docs/data-policy.md",
-    "docs/reproduce.md",
-    "README.md",
-    "RELEASE.md",
-    "scripts/build_web_data.py",
-    "scripts/fetch_data.py",
-    "scripts/prepare_full.py",
-    "sources.html",
-    "web-data/manifest.json"
+    "docs/raw-provenance-discrepancies.md",
+    "sources.html"
   ],
-  "new_public_files": [
-    "docs/raw-provenance-discrepancies.md"
-  ],
-  "verification": "568/568 unchanged scientific saved outputs/web payloads; three exact historical raw input refusal controls and non-bulk plan success; local Chromium repository-subpath desktop and mobile preview, exact 65 packed values and visible six-record correction table, no JS exceptions; no raw archives, cache or private paths",
+  "new_public_files": [],
+  "verification": "568/568 unchanged scientific saved outputs/web payloads; exact historical acquisition/verification/staging refusal controls unchanged; two source records additive observations only; privacy scan passed",
   "files": [
     {
       "path": ".gitignore",
@@ -665,8 +655,8 @@
     },
     {
       "path": "data_sources.json",
-      "bytes": 722664,
-      "sha256": "2c622f0e67b1f6e86e43aae3d21d39a346485af8eec1ad77d35c50c6d42487da"
+      "bytes": 724267,
+      "sha256": "5ef4bbaa40f5579360af10248d8dd8d1e438ee5b1b7fc509e104682c454bc201"
     },
     {
       "path": "docs/data-policy.md",
@@ -690,8 +680,8 @@
     },
     {
       "path": "docs/raw-provenance-discrepancies.md",
-      "bytes": 3033,
-      "sha256": "cff1edb47f115eb66eccb1cc53b838cf78f6db4a1afc60e66909b881ff658d52"
+      "bytes": 4637,
+      "sha256": "ccf04316bc38d7931551cb781425de0ee3fbc76cb0963f48ad0f099bc28aaf06"
     },
     {
       "path": "docs/replay_manifest.json",
@@ -780,8 +770,8 @@
     },
     {
       "path": "sources.html",
-      "bytes": 7152,
-      "sha256": "ee8af0a876df5a946cf27ea2596506b40543d531acc5b43862e17d222b1bbee2"
+      "bytes": 7647,
+      "sha256": "1005d04312afa99329dd97c595fb79964dbd45f6e874ab6ae67ff9a22ab74c7e"
     },
     {
       "path": "styles.css",
@@ -3378,5 +3368,11 @@
       "bytes": 50381,
       "sha256": "a16f15fff5e7e56a5ec7c34d2dd99c42f1b2d89e1480c4d5266d3886d21ecc9e"
     }
-  ]
+  ],
+  "current_official_provider_evidence": {
+    "observations": 2,
+    "historical_identity_resolved": 0,
+    "other_disputed_current_provider_bytes_unverified": 4,
+    "details": "docs/raw-provenance-discrepancies.md"
+  }
 }

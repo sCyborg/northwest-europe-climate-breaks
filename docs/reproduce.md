@@ -2,9 +2,11 @@
 
 ## 1. Verification without data acquisition
 
-Python 3.12.4, NumPy 2.5.5, Matplotlib 3.11.2, netCDF4 1.7.6, cftime 1.6.7, shapely 2.2.0, pyshp 3.2.0, pyproj 3.8.0; Node 22.4.1 (historical DOM stub tests), clang 19.0.0git (Windows original). Install requirements.txt in a clean environment. A platform with different libraries or rendering/fonts may produce small numerical/plot serialization differences, which must be reported and compared, not silently counted as exact reproducibility.
+No numerical packages, browser, compiler, source cache, credentials or network connection are required to verify saved results. Run this from an ordinary clean checkout with Python 3.12 (the script uses the standard library only). The isolated flags below also disable user-site packages and site initialization.
 
-    python scripts/reproduce.py
+Git attributes preserve the exact sealed file bytes, including original line endings. Do not normalize CSVs or other sealed payloads: the published byte hashes intentionally detect such changes.
+
+    python -I -S scripts/reproduce.py
     python scripts/fetch_data.py
     python scripts/prepare_full.py
     python scripts/run_full_stage.py origins
@@ -13,7 +15,9 @@ These default to offline verification/dry planning; no download or raw run. repr
 
 ## 2. Frozen-input replay
 
-A compact frozen input snapshot can rerun every analysis without 54.6GB original gridded fields. docs/replay_manifest.json defines the exact relative input layout, byte sizes, hashes, stage commands and 34 expected table/HTML/figure output hashes. Existing source owners can provide the snapshot in a local directory with the specified layout; release of compact derived caches requires rights review. This repository does not include original source archives or those optional large derived monthly caches.
+Numerical dependencies are needed only for computation/replay and full raw regeneration. Install `requirements.txt` in a clean environment for these optional workflows; historical browser stub tests and native raw solvers use additional tools. Python 3.12.4, NumPy 2.5.5, Matplotlib 3.11.2, netCDF4 1.7.6, cftime 1.6.7, shapely 2.2.0, pyshp 3.2.0, pyproj 3.8.0; Node 22.4.1 (historical DOM stub tests), clang 19.0.0git (Windows original). A platform with different libraries or rendering/fonts may produce small numerical/plot serialization differences, which must be reported and compared, not silently counted as exact reproducibility.
+
+A compact frozen input snapshot can rerun every analysis without 54.6GB original gridded fields. docs/replay_manifest.json defines the exact relative input layout, byte sizes, hashes, stage commands and 34 expected table/HTML/figure output hashes. Existing source owners can provide the snapshot in a local directory with the specified layout; release of compact derived caches requires rights review. This repository does not include the exact frozen replay inputs, original source archives or optional large derived monthly caches. The default saved-results check above is fully usable without any of them.
 
     python scripts/reproduce.py --source-root <directory-with-exact-frozen-inputs> --stage all
     python scripts/reproduce.py --source-root <directory-with-exact-frozen-inputs> --stage 04-residuals

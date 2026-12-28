@@ -1,0 +1,3 @@
+# Release manifests bind exact file bytes, including original line endings.
+# Disable Git EOL conversion; text diff detection remains unchanged.
+* -text

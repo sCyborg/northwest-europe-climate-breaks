@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "repository": "northwest-europe-climate-breaks",
-  "release": "research-2026-12-28-provider-evidence-addendum",
-  "parent_public_commit": "2482f1a8b6b59347b274b4e3e4da1c32497dbc78",
-  "parent_release_manifest_sha256": "7b673cdb8b5add293351dbe4676ce3663586a0f5ca94d17b57320fc07f861672",
+  "release": "research-2026-12-28-checkout-verification-polish",
+  "parent_public_commit": "c4c73f1308f2759578a26227099f84379418b0ca",
+  "parent_release_manifest_sha256": "ed492a867f6dbcdc6498d9d26ec1d58cc198df75c61b103e9e3dff5e36981546",
   "code_license": "MIT; original project code only, source-specific notices and data rights separate",
   "source_inputs_recorded_sha256_observations": 519,
   "bulk_inputs_recorded_sha256_observations": 493,
@@ -12,17 +12,23 @@
   "bulk_inputs_without_reported_conflicting_digest": 487,
   "bulk_inputs_disputed_historical_identity": 6,
   "historical_identity_correction": "docs/raw-provenance-discrepancies.md",
-  "public_files_covered": 669,
-  "public_bytes_covered": 96583932,
+  "public_files_covered": 670,
+  "public_bytes_covered": 96585358,
   "manifest_exclusion": "This manifest lists all other public files; its own byte hash is recorded separately.",
   "changed_from_public_parent": [
-    "data_sources.json",
-    "docs/raw-provenance-discrepancies.md",
-    "sources.html"
+    "docs/reproduce.md",
+    "README.md"
   ],
-  "new_public_files": [],
-  "verification": "568/568 unchanged scientific saved outputs/web payloads; exact historical acquisition/verification/staging refusal controls unchanged; two source records additive observations only; privacy scan passed",
+  "new_public_files": [
+    ".gitattributes"
+  ],
+  "verification": "568/568 exact saved outputs/web payloads using Python standard library only; Git byte preservation policy prevents line-ending renormalization; six disputed historical raw inputs and two current provider observations unchanged",
   "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 153,
+      "sha256": "e8925d8861d1795222da5a875d190c1f5bc9c0254fef66e59cf5d231f6eee68c"
+    },
     {
       "path": ".gitignore",
       "bytes": 291,
@@ -690,8 +696,8 @@
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 7750,
-      "sha256": "2f0f31027f0eff24f3e0831c856e762f41c5257c6f00d8bac8b6e0e4095d95aa"
+      "bytes": 8562,
+      "sha256": "5810ea9e5eda565d934c474247ee8030b4fa566432b6f3bdd0ed3cebb862f390"
     },
     {
       "path": "docs/result_manifest.json",
@@ -720,8 +726,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4543,
-      "sha256": "0c84291bedc0f0a4823f0fa9e67af65759a53944b813c6564df0bb9a4b21594c"
+      "bytes": 5004,
+      "sha256": "8eaa0359637110388886091f94b5389e2d818f661fd3540aee951065647e3177"
     },
     {
       "path": "RELEASE.md",

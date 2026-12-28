@@ -31,11 +31,11 @@ The static website consumes the compact, versioned [browser-data manifest](web-d
 
 All eight original analysis stages are included as source, with narrow platform adaptations for compiler/export and invocation only. The versioned full-precision tables and source hashes preserve positive and negative findings.
 
-## Quick verification
+## Quick verification (Python standard library only)
 
-    python scripts/reproduce.py
+    python -I -S scripts/reproduce.py
 
-Verifies saved results and browser payload hashes without downloading data. Frozen-input mode reruns eight analyses; optional full regeneration downloads or uses exact public source records, compiles numerical solvers, and recomputes trajectories. See the [reproduction guide](docs/reproduce.md). No credentials, original bulk NetCDF files, downloaded source archives, individual raw endpoints or binaries are included.
+No dependency installation or dataset download is needed for saved-result verification. A plain `python scripts/reproduce.py` also works; `-I -S` demonstrates the standard-library-only path. Git is configured by `.gitattributes` to preserve the published byte sequences, including original line endings; a normalized or edited scientific file correctly fails the hash check. Frozen-input mode (requires numerical dependencies and exact separately held compact replay inputs, which are not distributed here) reruns eight analyses; optional full regeneration is a separate task requiring dependencies, exact raw source records, numerical solvers and trajectory computation. See the [reproduction guide](docs/reproduce.md). No credentials, original bulk NetCDF files, downloaded source archives, individual raw endpoints or binaries are included.
 
 ## Publication boundary
 

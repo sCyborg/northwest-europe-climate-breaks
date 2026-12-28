@@ -24,6 +24,7 @@ def main():
  print('Stages:',', '.join(PHASES.values()))
  if not args.stage_cache:return
  m=json.loads((ROOT/'data_sources.json').read_text(encoding='utf8'))
+ if any(r.get('historical_identity_status')=='disputed' for r in m['files']):raise SystemExit('Historical raw-stage preparation refused: disputed source byte identities; see docs/raw-provenance-discrepancies.md.')
  if not args.allow_size_only and any(not r['sha256'] for r in m['files']):raise SystemExit('Explicit size-only acknowledgement needed for unpinned historical bulk inputs, or update exact source lock first.')
  for r in m['files']:
   p=cache/r['relative_cache_path']

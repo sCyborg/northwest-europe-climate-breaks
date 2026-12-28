@@ -1,32 +1,37 @@
 {
   "schema_version": 1,
   "repository": "northwest-europe-climate-breaks",
-  "release": "research-2026-12-28",
-  "parent_integrated_manifest_sha256": "712c718e95eda675773f990aac0af669ed4aa7a3c6856162d53ab243b8fa0fae",
+  "release": "research-2026-12-28-provenance-correction",
+  "parent_public_commit": "898fb74b8842412bfe5967aa1d94c073837095f7",
+  "parent_release_manifest_sha256": "bf136fc828b7fc587a49d8f3d982b4c815ab827a37d8527e6aa33a2fcae7963a",
   "code_license": "MIT; original project code only, source-specific notices and data rights separate",
-  "source_inputs_sha256_pinned": 519,
-  "bulk_inputs_sha256_pinned": 493,
+  "source_inputs_recorded_sha256_observations": 519,
+  "bulk_inputs_recorded_sha256_observations": 493,
   "bulk_bytes": 54581702684,
-  "public_files_covered": 668,
-  "public_bytes_covered": 96568888,
+  "source_inputs_without_reported_conflicting_digest": 513,
+  "bulk_inputs_without_reported_conflicting_digest": 487,
+  "bulk_inputs_disputed_historical_identity": 6,
+  "historical_identity_correction": "docs/raw-provenance-discrepancies.md",
+  "public_files_covered": 669,
+  "public_bytes_covered": 96580230,
   "manifest_exclusion": "This manifest lists all other public files; its own byte hash is recorded separately.",
-  "changed_from_integrated": [
+  "changed_from_public_parent": [
     "app.js",
     "data_sources.json",
     "docs/data-policy.md",
     "docs/reproduce.md",
-    "index.html",
     "README.md",
+    "RELEASE.md",
     "scripts/build_web_data.py",
+    "scripts/fetch_data.py",
+    "scripts/prepare_full.py",
     "sources.html",
     "web-data/manifest.json"
   ],
   "new_public_files": [
-    ".nojekyll",
-    "LICENSE",
-    "RELEASE.md"
+    "docs/raw-provenance-discrepancies.md"
   ],
-  "verification": "568/568 saved outputs and web payloads, local Chromium repository-subpath desktop and mobile preview, 65 packed origin values independent Python cross-check, no raw archives/cache/private paths/tickets",
+  "verification": "568/568 unchanged scientific saved outputs/web payloads; three exact historical raw input refusal controls and non-bulk plan success; local Chromium repository-subpath desktop and mobile preview, exact 65 packed values and visible six-record correction table, no JS exceptions; no raw archives, cache or private paths",
   "files": [
     {
       "path": ".gitignore",
@@ -655,18 +660,18 @@
     },
     {
       "path": "app.js",
-      "bytes": 25788,
-      "sha256": "3a0d364532be18081f317359881243193c62ef44acbd0ec401f6e5721988d8c9"
+      "bytes": 25987,
+      "sha256": "99a1e16765daba163cc06e3e40694516830acfc4218b8452430d708e556682ac"
     },
     {
       "path": "data_sources.json",
-      "bytes": 718765,
-      "sha256": "95bf8f2ab0235b37d1821696e281139ae53e7c76d5d26ff405a09ca4c0feceaa"
+      "bytes": 722664,
+      "sha256": "2c622f0e67b1f6e86e43aae3d21d39a346485af8eec1ad77d35c50c6d42487da"
     },
     {
       "path": "docs/data-policy.md",
-      "bytes": 5885,
-      "sha256": "e9f432a4a322f8af5bd5f237b8d9c9c96bd97b752758e6973f4f8c7357d4712a"
+      "bytes": 6079,
+      "sha256": "6bccf4e23cd5d8478c9814ff059b16afa67d32acf7661f68d8827e09e4547fd3"
     },
     {
       "path": "docs/derived-data-rights-audit.json",
@@ -684,14 +689,19 @@
       "sha256": "9e6bbdcb6fe00af9d110975856ba2b824b6e3a8629fc2759f7b506cbe5d43f26"
     },
     {
+      "path": "docs/raw-provenance-discrepancies.md",
+      "bytes": 3033,
+      "sha256": "cff1edb47f115eb66eccb1cc53b838cf78f6db4a1afc60e66909b881ff658d52"
+    },
+    {
       "path": "docs/replay_manifest.json",
       "bytes": 77553,
       "sha256": "05e40e75186a092d367ad6846700b428c1b97fe9bee5457551ccbcba379c748e"
     },
     {
       "path": "docs/reproduce.md",
-      "bytes": 7256,
-      "sha256": "67cf32948f109c1056375dec89f1a0730f6acefe4eb1f75f8765315acb1d3e4d"
+      "bytes": 7750,
+      "sha256": "2f0f31027f0eff24f3e0831c856e762f41c5257c6f00d8bac8b6e0e4095d95aa"
     },
     {
       "path": "docs/result_manifest.json",
@@ -720,13 +730,13 @@
     },
     {
       "path": "README.md",
-      "bytes": 4306,
-      "sha256": "e69832d96f80d7b41c09f0a4e3e228807112d92499a20542da841a0a5b10c25a"
+      "bytes": 4543,
+      "sha256": "0c84291bedc0f0a4823f0fa9e67af65759a53944b813c6564df0bb9a4b21594c"
     },
     {
       "path": "RELEASE.md",
-      "bytes": 1676,
-      "sha256": "a5389e3e21b1da0d543f939ed5447ff04c7803fe06081e702e404b1778547a01"
+      "bytes": 1899,
+      "sha256": "68962b8cfd351a3294ddd82f889b4ae1bf502156df7c954a1d6336cd2ac699d5"
     },
     {
       "path": "requirements.txt",
@@ -735,8 +745,8 @@
     },
     {
       "path": "scripts/build_web_data.py",
-      "bytes": 11757,
-      "sha256": "4401280a63ab41dd6bd7d5e85de48de6db8f3d3e9bae826e8818e52b70bdc41a"
+      "bytes": 11826,
+      "sha256": "dca556f094845373c73f252c914b810ae6f8f997334373a097e8070e4267b41e"
     },
     {
       "path": "scripts/compile_native.py",
@@ -745,13 +755,13 @@
     },
     {
       "path": "scripts/fetch_data.py",
-      "bytes": 5214,
-      "sha256": "05edb72d4541854d5f6d5da59101526f36b8168eda903d62274537fbf8448b75"
+      "bytes": 5570,
+      "sha256": "c483acb674ba51af933ff0f58187df574fa9ba1771bec508878efff40f433901"
     },
     {
       "path": "scripts/prepare_full.py",
-      "bytes": 3510,
-      "sha256": "5c8f74981554a53226a5cb9ce081d34ec186f397db190ce21f41860bf30a657a"
+      "bytes": 3723,
+      "sha256": "4f0fb4791a9ded6ea6693ab7fa73264ff310ca065b093decc6a168055374c5ae"
     },
     {
       "path": "scripts/reproduce.py",
@@ -770,8 +780,8 @@
     },
     {
       "path": "sources.html",
-      "bytes": 4796,
-      "sha256": "00f8516a3b80e1e0a2fc0c20e83669babe593125531a50211e158d942c40b625"
+      "bytes": 7152,
+      "sha256": "ee8af0a876df5a946cf27ea2596506b40543d531acc5b43862e17d222b1bbee2"
     },
     {
       "path": "styles.css",
@@ -780,8 +790,8 @@
     },
     {
       "path": "web-data/manifest.json",
-      "bytes": 103931,
-      "sha256": "4a5fdfbff43a0eaad5f36c9b5cf246007b8eea91b0d2765334b2cd3a35e810db"
+      "bytes": 104000,
+      "sha256": "414f68013839c8ea3a8f9b3851865c4a510b3f36404196e3ac4b7ead83f1ba3d"
     },
     {
       "path": "web-data/maritime-series/235.json",

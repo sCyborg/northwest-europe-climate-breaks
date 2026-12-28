@@ -5,7 +5,7 @@
   "record_count": 519,
   "bulk_count": 493,
   "bulk_bytes": 54581702684,
-  "hash_policy": "All 519 recorded source inputs have measured SHA-256 and exact byte counts (including 493 bulk NetCDF files). Relative retrieval paths, source URLs, product versions, requested subsets and dataset retrieval dates retained. Hashes certify the retained originally acquired bytes; mutable upstream revisions may no longer match, and fresh regeneration was not performed.",
+  "hash_policy": "All 519 recorded source inputs retain measured SHA-256 observations and exact byte counts (493 bulk NetCDF files). Of these, 513 records (487 bulk) have no reported conflicting digest in the independent recheck; six bulk records have disputed historical byte identity. Their original reported SHA-256 values are preserved alongside separate later observed hashes. Matching file metadata does not establish exact bytes. No fresh full raw regeneration was performed; neither digest of a disputed file is certified as the historical input. Relative retrieval paths, source URLs, product versions, requested subsets and dataset retrieval dates retained.",
   "excluded_raw": "Failed Madrid response, partial/retry download fragments, generated path endpoints and unrelated source files.",
   "files": [
     {
@@ -1731,7 +1731,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "51f36f720c6192e05ebe2be6a1647e60d5fa4552596c30246d773ef13ffc21bb",
+      "later_observation": "One later read differed; six subsequent independent reads matched the originally recorded digest. Historical byte identity remains disputed.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -3764,7 +3768,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "4bc1e2ce2cf90da4cd3f6d778e757105356dc3b488493f3f07d34656e4e220a9",
+      "later_observation": "Later independent reads consistently returned the alternate digest.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -4277,7 +4285,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "28fa9a819368a9d40c2497a09d2c1999e1f1a19f5d4b1df426806753d930a427",
+      "later_observation": "Later independent reads consistently returned the alternate digest.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -8989,7 +9001,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "a4913621ccb31e14399d538514a480a4238a1f3210c8b11d6b170bbcbf78c890",
+      "later_observation": "Later independent reads consistently returned the alternate digest.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -9274,7 +9290,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "ea23ccb7bb2006abe1b20ce17d2b16bde32586e5965b6213597d2875dcf51c44",
+      "later_observation": "Later independent reads consistently returned the alternate digest.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -9730,7 +9750,11 @@
         "https://psl.noaa.gov/data/reanalysis/reanalysis.shtml",
         "https://psl.noaa.gov/data/obs/download/Citation.html"
       ],
-      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
+      "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement.",
+      "historical_identity_status": "disputed",
+      "later_observed_sha256": "a717c0f7a30a8e31e388d22f79d399a6735cdba296a0d2fa955525ae50f01b55",
+      "later_observation": "Later independent reads consistently returned the alternate digest.",
+      "identity_limitation": "Reported size and modification time did not change; metadata equality cannot establish byte identity. Neither digest is certified as the exact historical input used by the original analysis. Original reported SHA-256 retained, not replaced."
     },
     {
       "dataset": "NOAA PSL NCEP-NCAR Reanalysis 1",
@@ -9903,5 +9927,14 @@
       ],
       "attribution": "NCEP/NCAR Reanalysis 1, Kalnay et al. (1996), data provided by NOAA Physical Sciences Laboratory, Boulder, Colorado, USA (https://psl.noaa.gov/); independently derived, not official NOAA output or endorsement."
     }
-  ]
+  ],
+  "historical_identity_review": {
+    "records": 519,
+    "bulk_records": 493,
+    "non_disputed_records": 513,
+    "non_disputed_bulk_records": 487,
+    "disputed_bulk_records": 6,
+    "scope": "Independent source-byte recheck; not an investigation of cause or reconstruction of original historical bytes. Derived saved results and compact frozen replay evidence unchanged.",
+    "details": "docs/raw-provenance-discrepancies.md"
+  }
 }

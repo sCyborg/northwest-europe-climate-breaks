@@ -28,6 +28,11 @@ def main():
  records=[r for r in manifest['files'] if (not args.dataset or r['dataset'] in args.dataset) and (args.include_bulk or not r['bulk'])]
  if not records:raise SystemExit('No matching records; check exact dataset names.')
  print(f'{len(records)} records, {sum(r["bytes"] for r in records):,} bytes; bulk={args.include_bulk}')
+ disputed=[r for r in records if r.get('historical_identity_status')=='disputed']
+ if disputed:
+  print('Disputed historical byte identity:',len(disputed))
+  for r in disputed:print('DISPUTED',r['relative_cache_path'],r['sha256'],r['later_observed_sha256'])
+  if args.verify_local or args.fetch:raise SystemExit('Exact historical acquisition/verification refused for disputed source records; see docs/raw-provenance-discrepancies.md.')
  if args.verify_local:
   errors=[];unknown=[]
   for r in records:

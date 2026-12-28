@@ -1,0 +1,53 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>North Sea | Station atlas</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.45 system-ui;background:#f6f7f3;color:#19354b;margin:2.5% auto;padding:0 20px;max-width:1250px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1.05;margin:12px 0}b,small{color:#11665f}select,input,button{padding:9px;border-radius:6px;border:1px solid #becfce;background:white;color:inherit;font:inherit;max-width:100%}button{cursor:pointer}label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:bold}nav{display:flex;flex-wrap:wrap;gap:9px;margin:17px 0}main{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}article,aside{background:white;border-radius:12px;padding:15px;min-width:0}svg{display:block;width:100%;margin:12px 0;background:#e2eef5;border-radius:6px;touch-action:none;cursor:grab}circle{cursor:pointer}circle:hover{stroke:#ef5626;stroke-width:4}#legend{display:flex;flex-wrap:wrap;gap:11px;font-size:12px}#legend i{display:inline-block;width:11px;height:11px;border-radius:100%;margin-right:4px}h2{font-size:21px;margin:5px 0}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:right;border-bottom:1px solid #e8eeee;padding:7px 3px}th:first-child,td:first-child{text-align:left}#panel{background:#edf5f2;padding:14px;margin:14px 0;border-radius:8px}#panel p{margin:6px 0}#tip{position:fixed;display:none;background:#132d43;color:white;padding:7px 10px;pointer-events:none;border-radius:5px}footer{margin:15px 0;font-size:13px}summary{cursor:pointer;font-weight:bold}@media(max-width:850px){main{grid-template-columns:1fr}}
+</style>
+<small>EUROPEAN STATION ATLAS &nbsp; / &nbsp; 1961–2025</small>
+<h1>How far inland does the North Sea signal reach?</h1>
+<nav>
+<label>Period<select id="season"><option>Annual</option><option>Winter</option><option>Spring</option><option>Summer</option><option>Autumn</option></select></label>
+<label>Colour by<select id="metric"><option value="4">Added R² from North Sea temperature</option><option value="0">Frozen maritime R²</option><option value="3">Blocked maritime R²</option><option value="5">Added R² controlling for NE Atlantic</option></select></label>
+<label>Ring stations with<select id="match"><option value="both">1988 and 2014</option><option>1988</option><option>1999</option><option>2014</option><option>2015</option><option>None</option></select></label>
+<label>Sample<select id="filter"><option>All 162 stations</option><option>Exclude Germany and NL</option><option>≥100 km from any coast</option><option>Germany and NL only</option></select></label></nav>
+<main><article><div id="legend"></div>
+<svg id="map" viewBox="0 0 760 760"><g id="land" fill="#fcfbf6" stroke="#a1b3b9" stroke-width=".6"></g><text x="270" y="350" fill="#557088" font-size="12">North Sea</text><g id="dots"></g></svg>
+<button id="zin">+</button> <button id="zout">−</button> <button id="reset">Reset</button> &nbsp; Drag to pan. Select a dot to inspect it.</article>
+<aside><b id="totals"></b><p id="desc"></p><table><thead><tr><th>North Sea</th><th>Stations</th><th>Median</th><th>Ringed</th></tr></thead><tbody id="bands"></tbody></table>
+<h2>Station details</h2><select id="station" aria-label="Station"></select><div id="panel"></div>
+<small>Break years are the first years at a new fitted level. A dash means no break selected. The orange outline marks your selection.</small>
+</aside></main><footer><details open><summary>How to read the map</summary><p>Each model uses the same regional wind components and North Sea surface temperature, fitted separately to each station. Frozen fits learn from 1961–85 and reconstruct 1986–2025. Blocked fits withhold five years and a one-year buffer either side. Added R² compares held-out results with and without sea temperature, retaining both winds and a linear time trend. Negative values mean worse results. The Atlantic option includes northeastern Atlantic temperature on both sides.</p><p>Distances are approximate straight-line distances to the North Sea coastline. Ring matches are exact dates in the selected period, not necessarily the annual record. Stations share weather. The map describes predictive associations and does not establish a causal boundary. Sources include KNMI, NOAA GHCN-M, ERSSTv5, NCEP–NCAR and Natural Earth.</p></details></footer><div id="tip"></div>
+<script>
+const data=STATIONS_JSON,paths=LAND_JSON,$=id=>document.getElementById(id),[season,metric,match,filter,station,map]=['season','metric','match','filter','station','map'].map($)
+const xy=(x,y)=>[(x-2480)*.18,(5710-y)*.18],palette=['#a06143','#e4c57e','#99caba','#399c98','#116580','#192b58']
+$('land').innerHTML=paths.map(p=>'<path d="M'+p.map(v=>xy(...v).map(x=>x.toFixed(1)).join(',')).join('L')+'Z"/>').join('')
+let box=[0,0,760,760],selected='260',subset
+function view(){map.setAttribute('viewBox',box.join(' '));draw()}
+function zoom(f){let n=Math.max(80,Math.min(760,box[2]*f));box=[box[0]+(box[2]-n)/2,box[1]+(box[2]-n)/2,n,n];view()}
+$('zin').onclick=()=>zoom(.6);$('zout').onclick=()=>zoom(1.7);$('reset').onclick=()=>{box=[0,0,760,760];view()}
+let drag
+map.onpointerdown=e=>{if(e.target.tagName!=='circle'){drag=[e.clientX,e.clientY,...box];map.setPointerCapture(e.pointerId)}}
+map.onpointermove=e=>{if(drag){let f=box[2]/map.clientWidth;box[0]=drag[2]+(drag[0]-e.clientX)*f;box[1]=drag[3]+(drag[1]-e.clientY)*f;map.setAttribute('viewBox',box.join(' '))}}
+map.onpointerup=map.onpointercancel=()=>drag=null
+const median=a=>{a.sort((x,y)=>x-y);return a.length?((a[Math.floor(a.length/2)]+a[Math.floor((a.length-1)/2)])/2).toFixed(2):'—'}
+function draw(){
+let m=+metric.value,s=season.selectedIndex,k=filter.selectedIndex,vals=r=>r[10][s],val=r=>vals(r)[m],hit=r=>(match.value==='both'?['1988','2014']:[match.value]).every(y=>vals(r)[7].split(' ').includes(y))
+subset=data.filter(r=>[true,!['Germany','Netherlands'].includes(r[1]),r[6]>=100,['Germany','Netherlands'].includes(r[1])][k])
+let edges=m>=4?[0,.05,.1,.2,.3]:[0,.2,.4,.6,.8],size=box[2]/760
+$('legend').innerHTML=palette.map((c,i)=>'<span><i style="background:'+c+'"></i>'+(i===0?'&lt; 0':i===5?'≥ '+edges[4]:edges[i-1]+'–'+edges[i])+'</span>').join('')+' ○ Exact match'
+if(!subset.some(r=>r[2]===selected))selected=subset[0][2]
+station.innerHTML=subset.map(r=>'<option value="'+r[2]+'">'+r[1]+' · '+r[0]+'</option>').join('');station.value=selected
+$('dots').innerHTML=subset.map((r,i)=>{let [x,y]=xy(r[3],r[4]);return '<circle data-i="'+i+'" cx="'+x+'" cy="'+y+'" r="'+(hit(r)?5.6:4.7)*size+'" fill="'+palette[edges.filter(t=>val(r)>=t).length]+'" stroke="'+(hit(r)?'#132334':'white')+'" stroke-width="'+(hit(r)?2:1)*size+'"/>'}).join('')
+let r=subset.find(r=>r[2]===selected),v=vals(r),[x,y]=xy(r[3],r[4])
+$('dots').insertAdjacentHTML('beforeend','<circle pointer-events="none" cx="'+x+'" cy="'+y+'" r="'+10*size+'" fill="none" stroke="#ef5626" stroke-width="'+2*size+'"/>')
+$('totals').textContent=season.value+'   /   '+subset.filter(hit).length+' of '+subset.length+' stations ringed'
+$('desc').textContent=m>=4?'Median gain in held-out R² when sea temperature is added. A gain of 0.10 is ten percentage points.':'Median reconstruction R². Negative scores are worse than using the test-period mean.'
+$('bands').innerHTML=[0,250,500,750,1000].map((t,i)=>{let a=subset.filter(r=>r[5]>=t&&(i===4||r[5]<t+250));return '<tr><td>'+(i===4?'≥1000':t+'–'+(t+250))+' km<td>'+a.length+'<td>'+median(a.map(val))+'<td>'+a.filter(hit).length+'</tr>'}).join('')
+$('panel').innerHTML='<b>'+r[0]+' · '+r[2]+'</b><p>'+r[5]+' km to North Sea · '+r[6]+' km to nearest coast · '+r[7]+' m elevation</p><p>Frozen R² '+v[0].toFixed(2)+' · RMSE '+v[1].toFixed(2)+' °C</p><p>Blocked R² '+v[3].toFixed(2)+' · Added R² '+v[4].toFixed(2)+'</p><table>'+['Observed','Maritime residual','Wind + trend residual','Wind + trend + sea residual'].map((l,i)=>'<tr><td>'+l+'<td>'+(v[7+i]||'—')+'</tr>').join('')+'</table>'
+}
+$('dots').onpointermove=e=>{let r=subset[e.target.dataset.i];if(!r)return;let t=$('tip');t.textContent=r[0]+' · '+r[5]+' km · '+r[10][season.selectedIndex][+metric.value].toFixed(2);t.style.cssText='display:block;left:'+Math.max(0,Math.min(innerWidth-300,e.clientX+10))+'px;top:'+(e.clientY+12)+'px'}
+$('dots').onpointerout=()=>$('tip').style.display='none'
+$('dots').onclick=e=>{let r=subset[e.target.dataset.i];if(r){selected=r[2];draw()}}
+station.onchange=()=>{selected=station.value;box=[0,0,760,760];view()}
+season.onchange=()=>{match.value=['both','1988','1988','2014','1999'][season.selectedIndex];draw()}
+filter.onchange=metric.onchange=match.onchange=draw;draw()
+</script>

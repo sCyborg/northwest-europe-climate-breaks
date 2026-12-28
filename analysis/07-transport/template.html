@@ -1,0 +1,64 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>North Sea | Air transport</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.45 system-ui;background:#f6f7f3;color:#19354b;margin:2.5% auto;padding:0 20px;max-width:1250px}h1{font-size:clamp(28px,4vw,47px);letter-spacing:-.05em;line-height:1.05;margin:12px 0}b,small{color:#11665f}select,input,button{padding:9px;border-radius:6px;border:1px solid #becfce;background:white;color:inherit;font:inherit;max-width:100%}button{cursor:pointer}label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:bold}nav{display:flex;flex-wrap:wrap;gap:9px;margin:17px 0}main{display:grid;grid-template-columns:1.5fr 1fr;gap:16px}article,aside{background:white;border-radius:12px;padding:15px;min-width:0}svg{display:block;width:100%;margin:12px 0;background:#e2eef5;border-radius:6px;touch-action:none;cursor:grab}circle{cursor:pointer}circle:hover{stroke:#ef5626;stroke-width:4}#legend{display:flex;flex-wrap:wrap;gap:11px;font-size:12px}#legend i{display:inline-block;width:11px;height:11px;border-radius:100%;margin-right:4px}h2{font-size:21px;margin:5px 0}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:right;border-bottom:1px solid #e8eeee;padding:7px 3px}th:first-child,td:first-child{text-align:left}#panel{background:#edf5f2;padding:14px;margin:14px 0;border-radius:8px}#panel p{margin:6px 0}#tip{position:fixed;display:none;background:#132d43;color:white;padding:7px 10px;pointer-events:none;border-radius:5px}footer{margin:15px 0;font-size:13px}summary{cursor:pointer;font-weight:bold}@media(max-width:850px){main{grid-template-columns:1fr}}
+</style>
+<small>ATMOSPHERIC TRANSPORT &nbsp; / &nbsp; 1961–2025</small>
+<h1>Which air passed over the North Sea?</h1>
+<p>Choose a station to see one 72-hour backward path. Dot colours summarize all arrivals in the selected season across 65 years. Rings mark exact breaks in the selected record.</p>
+<nav>
+<label>Season<select id="season"><option>Annual</option><option>Winter</option><option>Spring</option><option>Summer</option><option>Autumn</option></select></label>
+<label>Dot colour<select id="metric"><option value="0">North Sea crossings (%)</option><option value="1">Hours over North Sea per crossing path</option><option value="2">Land hours since contact</option><option value="3">Final stretch over land (h)</option><option value="4">North Sea temperature (°C)</option><option value="5">Added R² from North Sea paths</option></select></label>
+<label>Ring dates in<select id="variable"><option>Air temperature</option><option>Contact frequency</option><option>Residence per arrival</option><option>Thermal exposure</option></select></label>
+<label>Break year<select id="year"><option>1988</option><option>1999</option><option>2014</option><option>None</option></select></label></nav>
+<main><article><div id="legend"></div>
+<svg id="map" viewBox="0 0 760 760"><g id="land" fill="#fcfbf6" stroke="#a1b3b9" stroke-width=".6"></g><g id="route" pointer-events="none"></g><g id="dots"></g></svg>
+<button id="zin">+</button> <button id="zout">−</button> <button id="reset">Reset</button> &nbsp; Drag to pan. Click a station to inspect its path.
+<p id="totals"></p></article>
+<aside><label>Station<select id="station"></select></label><div id="panel"></div>
+<label>Illustrative arrival at 00 UTC<select id="arrival"></select></label>
+<p>The orange line traces the selected arrival backwards. A square marks its position 72 hours earlier. Intermediate points are six hours apart. Paths may extend beyond the map.</p>
+<h2>Contact frequency</h2><canvas id="spark" width="720" height="185" style="width:100%"></canvas>
+<small>The chart shows each year from 1961 to 2025 on a 0–100% scale. Selected break dates are labelled. Season and sample date are linked. The break-year control only changes the rings.</small></aside></main>
+<footer>Calculated from NOAA PSL NCEP–NCAR 10 m winds and ERSSTv5 monthly sea temperatures, KNMI and NOAA GHCN-M station records, Natural Earth. Paths approximate horizontal flow. A contact requires at least one 45-minute midpoint over North Sea water. Land and water hours conditional on contact are blank when no path reached the sea. Added R² compares held-out results against winds, sea temperature and a time trend. See README for details.</footer><div id="tip"></div>
+<script>
+const data=DATA_JSON,paths=LAND_JSON,$=id=>document.getElementById(id),[season,metric,match,variable,station,map]=['season','metric','year','variable','station','map'].map($)
+const xy=(x,y)=>[(x-2480)*.18,(5710-y)*.18],palette=['#a06143','#e4c57e','#99caba','#399c98','#116580','#192b58']
+$('land').innerHTML=paths.map(p=>'<path d="M'+p.map(v=>xy(...v).map(x=>x.toFixed(1)).join(',')).join('L')+'Z"/>').join('')
+let box=[0,0,760,760],selected='260',subset
+function view(){map.setAttribute('viewBox',box.join(' '));draw()}
+function zoom(f){let n=Math.max(80,Math.min(760,box[2]*f));box=[box[0]+(box[2]-n)/2,box[1]+(box[2]-n)/2,n,n];view()}
+$('zin').onclick=()=>zoom(.6);$('zout').onclick=()=>zoom(1.7);$('reset').onclick=()=>{box=[0,0,760,760];view()}
+let drag
+map.onpointerdown=e=>{if(e.target.tagName!=='circle'){drag=[e.clientX,e.clientY,...box];map.setPointerCapture(e.pointerId)}}
+map.onpointermove=e=>{if(drag){let f=box[2]/map.clientWidth;box[0]=drag[2]+(drag[0]-e.clientX)*f;box[1]=drag[3]+(drag[1]-e.clientY)*f;map.setAttribute('viewBox',box.join(' '))}}
+map.onpointerup=map.onpointercancel=()=>drag=null
+const dates=DATES_JSON,arr=$('arrival')
+station.innerHTML=data.map(r=>'<option value="'+r.id+'">'+r.country+' · '+r.name+'</option>').join('')
+function datesFor(){
+ let old=arr.value?dates[+arr.value].slice(0,4):'2014'
+ arr.innerHTML=dates.map((d,i)=> !season.selectedIndex||i%4===season.selectedIndex-1?'<option value="'+i+'" '+(d.startsWith(old)?'selected':'')+'>'+d+'</option>':'').join('')
+}
+function draw(){
+ let s=season.selectedIndex,m=+metric.value,j=variable.selectedIndex,sz=box[2]/760
+ let edge=[[5,10,20,40,60],[4,8,12,16,20],[6,12,24,36,48],[10,20,30,40,50],[5,8,11,14,17],[0,.01,.03,.06,.10]][m]
+ let value=r=>r.stats[s][m],hit=r=>r.breaks[s][j].split(' ').includes(match.value)
+ $('legend').innerHTML=palette.map((c,i)=>'<span><i style="background:'+c+'"></i>'+(i===0?'&lt; '+edge[0]:i===5?'≥ '+edge[4]:edge[i-1]+'–'+edge[i])+'</span>').join('')+' ○ Exact match'
+ $('dots').innerHTML=data.map((r,i)=>{let [x,y]=xy(...r.pos);return '<circle data-i="'+i+'" cx="'+x+'" cy="'+y+'" r="'+(hit(r)?5.4:4.3)*sz+'" fill="'+(value(r)==null?'#ccc':palette[edge.filter(t=>value(r)>=t).length])+'" stroke="'+(hit(r)?'#132334':'white')+'" stroke-width="'+(hit(r)?2:1)*sz+'"/>'}).join('')
+ let r=data.find(r=>r.id===selected),v=r.stats[s],p=xy(...r.pos),q=r.lines[+arr.value];station.value=selected
+ $('dots').insertAdjacentHTML('beforeend','<circle pointer-events="none" cx="'+p[0]+'" cy="'+p[1]+'" r="'+10*sz+'" fill="none" stroke="#eb5615" stroke-width="'+2*sz+'"/>')
+ let pp=q?[p,...q.map(t=>xy(...t))]:[]
+ $('route').innerHTML=!q?'':'<polyline points="'+pp.join(' ')+'" fill="none" stroke="#e34d13" stroke-width="'+3*sz+'"/>'+pp.slice(1).map(a=>'<circle cx="'+a[0]+'" cy="'+a[1]+'" r="'+2.4*sz+'" fill="#913700"/>').join('')+'<rect x="'+(pp[12][0]-4*sz)+'" y="'+(pp[12][1]-4*sz)+'" width="'+8*sz+'" height="'+8*sz+'" fill="#913700"/>'
+ $('totals').textContent=season.value+'   /   '+data.filter(hit).length+' of 162 ringed. '+(!q?'Sample path outside the wind grid.':'')
+ $('panel').innerHTML='<b>'+r.name+' · '+r.km+' km from North Sea</b><p>'+season.value+' · '+v[0]+'% crossed the sea</p><table>'+['Hours over North Sea if crossed','Land hours since last contact','Final continuous land hours, all arrivals','North Sea SST (°C)','Added R² from North Sea paths','All marine SST (°C)','Land hours in 72 h, all arrivals'].map((l,i)=>'<tr><td>'+l+'<td>'+(v[i+1]??'—')+'</tr>').join('')+'</table><p>Break years</p><table>'+['Air temperature','Contact frequency','Residence per arrival','Thermal exposure'].map((l,i)=>'<tr><td>'+l+'<td>'+(r.breaks[s][i]||'—')+'</tr>').join('')+'</table>'
+ let g=$('spark').getContext('2d');g.clearRect(0,0,720,185);g.lineWidth=2;g.font='19px system-ui';g.fillStyle='#17354b'
+ for(let i=0;i<65;i++){g.fillStyle='#197f7d';g.fillRect(6+11*i,148-r.freq[s][i]*1.18,8,r.freq[s][i]*1.18)}
+ g.fillStyle='#a34316';for(let y of r.breaks[s][1].split(' ').filter(Boolean)){let x=6+11*(+y-1961);g.fillRect(x-2,26,3,122);g.fillText(y,x-22,20)}
+ g.fillStyle='#17354b';g.fillText('1961',6,175);g.fillText('2025',660,175)
+}
+$('dots').onpointermove=e=>{let r=data[e.target.dataset.i];if(!r)return;let t=$('tip');t.textContent=r.name+' · '+r.stats[season.selectedIndex][0]+'% contact';t.style.cssText='display:block;left:'+Math.max(0,Math.min(innerWidth-300,e.clientX+10))+'px;top:'+(e.clientY+12)+'px'}
+$('dots').onpointerout=()=>$('tip').style.display='none'
+$('dots').onclick=e=>{let r=data[e.target.dataset.i];if(r){selected=r.id;draw()}}
+station.onchange=()=>{selected=station.value;box=[0,0,760,760];view()}
+season.onchange=()=>{datesFor();draw()}
+arr.onchange=metric.onchange=variable.onchange=match.onchange=draw;datesFor();draw()
+</script>

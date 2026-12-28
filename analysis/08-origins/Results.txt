@@ -1,0 +1,49 @@
+EUROPEAN AIR ORIGINS   /   Research note
+
+1961–2025 • 162 stations • 7,702,128 daily paths • 30,808,512 endpoints
+The main contrasts below use the lower arrival level. The underlying data,
+operational region definitions and reproduction steps are in README.txt.
+
+Blind searches, with no supplied years
+Winter origin shares have their largest split in 1988 for the European mean at
+both heights and every duration. Each search necessarily returns a peak. None
+of those winter peaks survives correction over 80 settings (minimum p = .2215).
+The settings reuse the same underlying winds. At 30 days annual Dutch shares
+peak in 1988 and European shares in 1989, with adjusted p = .0345 and .014 at
+the lower level. That is the least reliable horizon, so treat this as tentative.
+
+At both 5 and 7 days and both levels the European mean source potential
+temperature selects autumn 1999 and annual 2014. Pressure adjustment matters.
+Ordinary source temperature selects neither date in the lower five-day series.
+The corresponding lower-level autumn source anomaly and the residual after
+dry compression also select 1999. The Dutch mean alone does not reproduce that
+autumn result. Even at European scale an alternative model allowing one jump
+on top of a linear trend picks earlier dates for source potential temperature.
+The data support changing thermal conditions more strongly than precise timing.
+
+European mean changes, degrees C, ten years after minus ten before
+                       Surface   Aloft   Source   En route   Mix   Within
+Winter 1988   5 days     2.09    1.77     1.44      0.33    1.58   -0.14
+              7 days     2.09    1.77     1.15      0.63    1.53   -0.39
+Autumn 1999   5 days     1.00    0.93     0.83      0.09    0.24    0.60
+              7 days     1.00    0.93     0.83      0.09    0.29    0.54
+Annual 2014   5 days     0.84    0.73     0.50      0.22    0.21    0.29
+              7 days     0.84    0.73     0.25      0.48    0.25    0.00
+Aloft = source + en route. Mix + within gives the pooled source change.
+Small differences arise from leap days and rounding. Surface is a separate
+station measurement. Comparison windows are descriptive and were chosen
+after the initial station study. They do not test for discontinuities.
+
+Dutch autumn 1999 is particularly interesting. Source warming of 0.69 and
+0.70 degrees at 5 and 7 days at the lower release falls to 0.06 and -0.10
+degrees at the higher release. At five days the NE Atlantic endpoint share
+rose from 20.1 to 22.1 percent and sampled air there warmed by 1.32 degrees.
+The fixed NE Atlantic 850 hPa box warmed by 0.38 degrees across those decades.
+The sampled air and the whole region at a fixed pressure are different quantities.
+At fixed 850 hPa only Scandinavia/Baltic selects both 1988 and 2014 annually.
+No fixed box selects autumn 1999.
+
+Six-hourly sensitivity checks in five years show only 60%, 50%, 31% and 21%
+agreement in broad endpoint regions at the lower level as the horizon lengthens.
+Daily smoothing produces warmer endpoints on average. These reconstructions do
+not establish a surface heat flux or a causal role for any individual sea.

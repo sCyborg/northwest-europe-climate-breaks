@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Air origins · European stations</title>
+<style>
+*{box-sizing:border-box}body{max-width:1230px;margin:3% auto;padding:0 20px;background:#f4f4ef;color:#143442;font:15px/1.48 system-ui}h1{font-size:clamp(32px,4.5vw,56px);letter-spacing:-.05em;line-height:1.04;margin:10px 0}h2{font-size:21px;letter-spacing:-.025em;margin:4px 0 8px}small,b{color:#176965}small{font-weight:bold;letter-spacing:.07em}nav,section{display:flex;gap:12px;flex-wrap:wrap;margin:17px 0}label{display:flex;flex-direction:column;gap:5px;font-weight:600;font-size:13px;max-width:100%}select{font:15px system-ui;color:#143442;background:white;max-width:100%;padding:10px;border:1px solid #c5d3d0;border-radius:7px}article,aside{background:white;border-radius:13px;padding:20px;min-width:0}aside{flex:1;padding:13px 15px;min-width:145px}aside strong{display:block;font-size:24px}main{display:grid;grid-template-columns:1fr 1fr;gap:15px}p{margin:8px 0}table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:right;border-bottom:1px solid #e6eceb;padding:7px 3px}th:first-child,td:first-child{text-align:left}td:first-child{max-width:180px}#warning{padding:10px 13px;background:#fff0d6;color:#805121;border-radius:7px}#trend{width:100%;display:block}footer{margin:20px 0;font-size:13px}#orig td:nth-child(3){font-weight:600}tr:hover{background:#f1f8f6}.muted{color:#58717c;font-size:13px}.caption{font-size:12px;color:#516875}#parts{margin-top:15px} @media(max-width:850px){main{grid-template-columns:1fr}td,th{font-size:12px;padding:6px 2px}}
+</style>
+<small>ATMOSPHERIC TRANSPORT &nbsp; / &nbsp; 1961–2025</small>
+<h1>Where was the air before it arrived?</h1>
+<p>Explore 162 stations at two arrival levels. Each day contributes one 3D backward path per level. Select a year to compare the ten years on either side.</p>
+<nav><label>Location<select id="loc"></select></label><label>Period<select id="period"><option>Annual</option><option>Winter</option><option>Spring</option><option>Summer</option><option>Autumn</option></select></label><label>Arrival pressure<select id="height"><option>92.5% of surface</option><option>85% of surface</option></select></label><label>Lookback<select id="lag"><option>5 days</option><option>7 days</option><option>14 days</option><option>30 days</option></select></label><label>Boundary<select id="year"><option>1988</option><option>1999</option><option selected>2014</option></select></label></nav>
+<p id="warning"></p><section id="cards"></section>
+<main><article><h2>Endpoint geography</h2><p id="subtitle" class="muted"></p><table><thead id="heading"></thead><tbody id="orig"></tbody></table><p class="caption">Δ is the change in percentage points. The origin is a location at a particular lookback time. It need not be where the air last touched the surface.</p></article>
+<article><h2>Temperature along the path</h2>
+<select id="metric" aria-label="Time series"><option>Source temperature</option><option>Source anomaly</option><option>Arrival minus source</option><option>Dry pressure effect</option><option>Remaining change</option><option>Arrival temperature aloft</option><option>Observed station temperature</option><option>Endpoint pressure</option><option>Time near the ground</option></select>
+<svg viewBox="0 0 540 225" id="trend"></svg>
+<p id="detected"></p><p class="caption">The orange line marks the selected comparison year. Teal labels show blind BIC break dates. The detector required ≥10 years between breaks.</p>
+<div id="parts"></div></article></main>
+<footer><details open><summary>How to read the reconstruction</summary>
+<p>Arrival temperatures are sampled aloft on the model grid. Observations are monthly station means. The dry pressure effect estimates what compression or expansion alone would do to the endpoint temperature. The remainder includes mixing, clouds, radiation, numerical error and other processes. It cannot measure direct surface heat transfer.</p>
+<p>The source anomaly compares an endpoint with its 1961–90 climatology at the same location, pressure and time of year. Near ground means within 100 hPa of the model surface. Regional boxes are approximate, with a North Sea coastline mask. Crossings along a path do not count as endpoints.</p>
+<p>Inputs from NOAA PSL NCEP–NCAR Reanalysis 1, KNMI, NOAA GHCN-M and Natural Earth. Daily averaged winds and pressure velocity, three-hour integration. Winter uses December of the previous year. Results are exploratory and regional averages are unweighted station means.</p></details></footer>
+<script>
+const $=id=>document.getElementById(id),[loc,period,height,lag,year,metric]=['loc','period','height','lag','year','metric'].map($)
+const locations=LOC_JSON,regions=REG_JSON,checks=CHECK_JSON,breaks=BREAK_JSON;
+const packed=atob('ARRAY_DATA'),buf=new Uint8Array(packed.length)
+for(let i=0;i<packed.length;i++)buf[i]=packed.charCodeAt(i)
+const vals=new Int16Array(buf.buffer)
+loc.innerHTML=locations.map((x,i)=>'<option value="'+i+'">'+x+'</option>').join('')
+function draw(){
+ const l=loc.selectedIndex,s=period.selectedIndex,h=height.selectedIndex,k=lag.selectedIndex,j=+year.value-1961,m=metric.selectedIndex
+ const id=(((l*5+s)*2+h)*4+k),data=(n)=>Array.from({length:65},(_,i)=>vals[(id*22+n)*65+i]/(n===7?10:100))
+ const avg=a=>a.reduce((x,y)=>x+y,0)/a.length,pair=a=>[avg(a.slice(j-10,j)),avg(a.slice(j,j+10))],delta=a=>{let [x,y]=pair(a);return y-x},signed=(x,d=2)=>Math.abs(x)<.5*10**(-d)?(0).toFixed(d):(x>0?'+':'')+x.toFixed(d)
+ const test=checks[h][k]
+ $('warning').textContent='Resolution check · Daily and six-hourly winds put '+test[0]+'% of endpoints in the same region. Typical separation was '+test[1]+' km.'+(k>1?' Treat this range as a sensitivity check only.':'')
+ $('cards').innerHTML=[['Station air',6],['Air aloft at arrival',5],['Source air',0],['Change en route',2]].map(([label,n])=>'<aside>'+label+'<strong>'+signed(delta(data(n)))+' °C</strong></aside>').join('')
+ const a=1961+j;$('subtitle').textContent=(a-10)+'–'+(a-1)+' compared with '+a+'–'+(a+9)
+ $('heading').innerHTML='<tr><th>Region<th>Before<th>After<th>Δ pp</tr>'
+ $('orig').innerHTML=regions.map((r,i)=>[r,...pair(data(i+10))]).sort((a,b)=>b[2]-a[2]).map(([r,v,w])=>'<tr><td>'+r+'<td>'+v.toFixed(1)+'%<td style="background:linear-gradient(90deg,#c9e6de '+w+'%,transparent '+w+'%)">'+w.toFixed(1)+'%<td>'+signed(w-v,1)+'</tr>').join('')
+ let q=data(m),lo=Math.floor(Math.min(...q)),hi=Math.ceil(Math.max(...q));if(hi===lo)hi++
+ const X=i=>54+i*7.28,Y=v=>180-(v-lo)*145/(hi-lo)
+ let path=q.map((v,i)=>X(i)+','+Y(v)).join(' '),dates=breaks[id][m]
+ $('trend').innerHTML='<g font-size="13" fill="#466371">'+[lo,(hi+lo)/2,hi].map(v=>'<text x="49" y="'+(Y(v)+4)+'" text-anchor="end">'+v+'</text><path stroke="#d4e0df" d="M54 '+Y(v)+'H520"/>').join('')+'<line stroke="#d77932" stroke-width="2" x1="'+X(j)+'" x2="'+X(j)+'" y1="27" y2="184"/><polyline fill="none" stroke="#334f6a" stroke-width="2" points="'+path+'"/>'+[1961,1980,2000,2025].map(y=>'<text x="'+X(y-1961)+'" y="207" text-anchor="middle">'+y+'</text>').join('')+dates.map(y=>'<text text-anchor="middle" fill="#007d71" x="'+X(y-1961)+'" y="19">'+y+'</text><path stroke="#008679" stroke-dasharray="4 3" d="M'+X(y-1961)+' 24 V180"/>').join('')+'</g>'
+ $('detected').textContent='Decade means  '+pair(q).map(v=>v.toFixed(2)).join(' → ')+(m===7?' hPa':m===8?'%':' °C')+'   ·   '+(dates.length?'Breaks '+dates.join(', '):'No break selected')
+ $('parts').innerHTML='<b>Change in arrival temperature aloft</b><table>'+[['Origin climatology',9],['Source anomaly',1],['Dry pressure effect',3],['Remaining change',4]].map(([t,n])=>'<tr><td>'+t+'<td>'+signed(delta(data(n)))+' °C</tr>').join('')+'</table><p class="caption">Terms sum to the change aloft, subject to rounding. These are diagnostic components, not independent causes.</p>'
+}
+for(let e of [loc,period,height,lag,year,metric])e.onchange=draw;draw()
+</script>
+

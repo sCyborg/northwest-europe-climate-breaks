@@ -1,0 +1,25 @@
+# Bulk/credential inputs and local replay artifacts are never versioned.
+.cache/
+cache/
+raw/
+local-data/
+replay/
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.nc
+*.npy
+*.npz
+*.tar.gz
+*.zip
+*.dll
+*.so
+*.dylib
+*.partial
+*.retry
+*.chunk
+*.hdr
+*.log
+scripts/_stage_private.py

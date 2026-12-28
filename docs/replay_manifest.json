@@ -1,0 +1,2129 @@
+{
+  "schema_version": 1,
+  "notes": "Frozen input digests from original workspace; no raw large grids or trajectory endpoints required here. Inputs stay ignored locally; offer compact permitted frozen artifacts separately only after license review. Exact bytes refer to original Windows dependency environment; floating-point/platform variations must be reported, not silently accepted.",
+  "stages": {
+    "01-knmi": {
+      "inputs": [
+        {
+          "source": "tg_hom_mnd260.txt",
+          "target": "tg_hom_mnd260.txt",
+          "bytes": 36310,
+          "sha256": "ca95602b09b4ee7fe0db5c6571a1891d19a8618bf54df835d7b2caceeae0e9a9"
+        },
+        {
+          "source": "etmgeg_260.zip",
+          "target": "etmgeg_260.zip",
+          "bytes": 2199237,
+          "sha256": "b93f9ffc09615c30425e512b3e160963b045ab57baba0d35256a5b26039fa0d0"
+        }
+      ],
+      "commands": [
+        [
+          "scan.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "annual.csv",
+          "target": "annual.csv",
+          "bytes": 3119,
+          "sha256": "d6f00013186f9ffd6917fcc8910781478a45bbe0cfa1214e7ff989f4e2b67140"
+        }
+      ]
+    },
+    "02-eurobreaks": {
+      "inputs": [
+        {
+          "source": "eurobreaks/monthly.csv",
+          "target": "monthly.csv",
+          "bytes": 24056306,
+          "sha256": "c3770665d76b3400494bf1448d1b084c71eb95be56cf4ad4a8047c5fe1027e1c"
+        }
+      ],
+      "commands": [
+        [
+          "analyze.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "eurobreaks/stations.csv",
+          "target": "stations.csv",
+          "bytes": 11030,
+          "sha256": "e580a5f95df38bb85b6243d64aeef47ba69106b1ac9f9cc2d4cbe1c5894b4742"
+        },
+        {
+          "source": "eurobreaks/results.csv",
+          "target": "results.csv",
+          "bytes": 648592,
+          "sha256": "b8f59ce0724e4614d638d098d5d3fcc1683893f91be8744adf355970f34d340f"
+        },
+        {
+          "source": "eurobreaks/explore.html",
+          "target": "explore.html",
+          "bytes": 19284,
+          "sha256": "bc9a56533c0dc3f5cbe44a16b2d432ef5802a308aaab8f30278b35436ef12707"
+        }
+      ]
+    },
+    "03-physics": {
+      "inputs": [
+        {
+          "source": "physics/physics-monthly.csv",
+          "target": "physics-monthly.csv",
+          "bytes": 850394,
+          "sha256": "1c033c2925ff0f20a0a29155d51020e8559ce965a4c5be672278c8198b9cf3e8"
+        },
+        {
+          "source": "physics/temperatures.csv",
+          "target": "temperatures.csv",
+          "bytes": 713472,
+          "sha256": "3a368c2239265979f491cdcbf7a8420f70ac179c4cda23a1c59a30fd6c3a7286"
+        }
+      ],
+      "commands": [
+        [
+          "scan.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "physics/seasonal.csv",
+          "target": "seasonal.csv",
+          "bytes": 372299,
+          "sha256": "59ae377cc77d8e45d6077c6da02d6700758ee1b15b563091facd1f4171a63be5"
+        },
+        {
+          "source": "physics/results.csv",
+          "target": "results.csv",
+          "bytes": 54561,
+          "sha256": "f41c3234d98bb6d21bee2eb21abf5c8cdeb02dfc16547cc5019d4aac35395a07"
+        },
+        {
+          "source": "physics/correlations.csv",
+          "target": "correlations.csv",
+          "bytes": 28855,
+          "sha256": "01c0aa8f9fe3361da49f7e77a3311c3aad84e1fc4eace6d678c093a76675c276"
+        }
+      ]
+    },
+    "04-residuals": {
+      "inputs": [
+        {
+          "source": "residuals/inputs.csv",
+          "target": "inputs.csv",
+          "bytes": 98306,
+          "sha256": "f9c6b9d67b2ddde6abc6b943d52198084ead59c0aefcf21a17488c40cb1f7436"
+        },
+        {
+          "source": "residuals/global.csv",
+          "target": "global.csv",
+          "bytes": 12890,
+          "sha256": "013cf13e48b738c7a15e702c780d85bcc35bb16903e3ad98e88c74850d739b6a"
+        },
+        {
+          "source": "residuals/physics-monthly.csv",
+          "target": "physics-monthly.csv",
+          "bytes": 850394,
+          "sha256": "1c033c2925ff0f20a0a29155d51020e8559ce965a4c5be672278c8198b9cf3e8"
+        },
+        {
+          "source": "residuals/temperatures.csv",
+          "target": "temperatures.csv",
+          "bytes": 713472,
+          "sha256": "3a368c2239265979f491cdcbf7a8420f70ac179c4cda23a1c59a30fd6c3a7286"
+        }
+      ],
+      "commands": [
+        [
+          "model.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "residuals/features.csv",
+          "target": "features.csv",
+          "bytes": 69035,
+          "sha256": "4cd7d5fac5ad0ae8ff795ad1051f65efffae1d85b11fd5e1e81bc39817e48082"
+        },
+        {
+          "source": "residuals/metrics.csv",
+          "target": "metrics.csv",
+          "bytes": 14553,
+          "sha256": "39ac48d360fe0207d89e5113b66afe6bdf3e41342b63360f2b4ad8cafda69897"
+        },
+        {
+          "source": "residuals/breaks.csv",
+          "target": "breaks.csv",
+          "bytes": 33441,
+          "sha256": "7ee3d906e69d6cfd16d76e0a59aa3d281b87681e1566f4f0e96abd27ea45c7b6"
+        },
+        {
+          "source": "residuals/cutoffs.csv",
+          "target": "cutoffs.csv",
+          "bytes": 3894,
+          "sha256": "8a5207d1a4ae4a84b7d605e9519dce236fab88eb35a04b844758f92aab265ecb"
+        },
+        {
+          "source": "residuals/predictions.csv",
+          "target": "predictions.csv",
+          "bytes": 569861,
+          "sha256": "0d29cc9e2365e2fdc715723981afdf0819b7f107b72f7530bbc3b5c7883a8b61"
+        }
+      ]
+    },
+    "05-structural": {
+      "inputs": [
+        {
+          "source": "structural/features.csv",
+          "target": "features.csv",
+          "bytes": 69035,
+          "sha256": "4cd7d5fac5ad0ae8ff795ad1051f65efffae1d85b11fd5e1e81bc39817e48082"
+        },
+        {
+          "source": "structural/predictions.csv",
+          "target": "predictions.csv",
+          "bytes": 569861,
+          "sha256": "0d29cc9e2365e2fdc715723981afdf0819b7f107b72f7530bbc3b5c7883a8b61"
+        }
+      ],
+      "commands": [
+        [
+          "analysis.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "structural/tests.csv",
+          "target": "tests.csv",
+          "bytes": 9102,
+          "sha256": "360675d4ebd28690b1a7079c0f0cbfbea5c836f0420478d304c21c548904e337"
+        },
+        {
+          "source": "structural/windows.csv",
+          "target": "windows.csv",
+          "bytes": 67515,
+          "sha256": "241cac80f750de2a41a78bd7757798aa9719cbf9837a5c0865e50bbdf9b4e647"
+        },
+        {
+          "source": "structural/contributions.csv",
+          "target": "contributions.csv",
+          "bytes": 2021,
+          "sha256": "eef577bbbc0b4bf6e7f99724fc051818f5f2c2196804f41695699523373d2fdf"
+        },
+        {
+          "source": "structural/profiles.csv",
+          "target": "profiles.csv",
+          "bytes": 314323,
+          "sha256": "0e93551353f845d38cef4eced15ae5614ee2373b3bcc6285fe1d6cd8672b8de7"
+        },
+        {
+          "source": "structural/autumn.csv",
+          "target": "autumn.csv",
+          "bytes": 5256,
+          "sha256": "1f18d5ca289fed9e03606266e868d7ece3b73da8e8f90eb7cedaf0ce30be5dd9"
+        }
+      ]
+    },
+    "06-maritime": {
+      "inputs": [
+        {
+          "source": "maritime/stations.csv",
+          "target": "stations.csv",
+          "bytes": 11030,
+          "sha256": "e580a5f95df38bb85b6243d64aeef47ba69106b1ac9f9cc2d4cbe1c5894b4742"
+        },
+        {
+          "source": "maritime/geo.csv",
+          "target": "geo.csv",
+          "bytes": 14159,
+          "sha256": "fd3f5a01e7ee8b265850c3e63ce1c99e9c3aa5623cecd405e526abd9aa783ab3"
+        },
+        {
+          "source": "maritime/temperatures.csv",
+          "target": "temperatures.csv",
+          "bytes": 713472,
+          "sha256": "3a368c2239265979f491cdcbf7a8420f70ac179c4cda23a1c59a30fd6c3a7286"
+        },
+        {
+          "source": "maritime/features.csv",
+          "target": "features.csv",
+          "bytes": 69035,
+          "sha256": "4cd7d5fac5ad0ae8ff795ad1051f65efffae1d85b11fd5e1e81bc39817e48082"
+        },
+        {
+          "source": "maritime/land.json",
+          "target": "land.json",
+          "bytes": 452619,
+          "sha256": "e01f4ef4d038dd6f1ca53e870a4dc0fbc8c5fd2cbea239ad811e6de156b62528"
+        }
+      ],
+      "commands": [
+        [
+          "run.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "maritime/results.csv",
+          "target": "results.csv",
+          "bytes": 181778,
+          "sha256": "44cd8b1db9d5f80b7884a9e54345a79c5f6cf26f1a53d07477a6157994c04a18"
+        },
+        {
+          "source": "maritime/predictions.csv",
+          "target": "predictions.csv",
+          "bytes": 5802581,
+          "sha256": "4b47340b7993e3d2928e7696d830346790325a1d128a75629e787ab681bd7b52"
+        },
+        {
+          "source": "maritime/overlap.csv",
+          "target": "overlap.csv",
+          "bytes": 29560,
+          "sha256": "902014a3eaf00bfd4ea75e2abcebae3c0fdedaa0d8dc475d4b80aaf1c77e624d"
+        },
+        {
+          "source": "maritime/atlas.html",
+          "target": "atlas.html",
+          "bytes": 556571,
+          "sha256": "d0bb8e02d33f37cadeb3f9cc668e0f1864b7585c05562c0871914848192251d1"
+        }
+      ]
+    },
+    "07-transport": {
+      "inputs": [
+        {
+          "source": "transport/stations.csv",
+          "target": "stations.csv",
+          "bytes": 11030,
+          "sha256": "e580a5f95df38bb85b6243d64aeef47ba69106b1ac9f9cc2d4cbe1c5894b4742"
+        },
+        {
+          "source": "transport/geo.csv",
+          "target": "geo.csv",
+          "bytes": 14159,
+          "sha256": "fd3f5a01e7ee8b265850c3e63ce1c99e9c3aa5623cecd405e526abd9aa783ab3"
+        },
+        {
+          "source": "transport/temperatures.csv",
+          "target": "temperatures.csv",
+          "bytes": 713472,
+          "sha256": "3a368c2239265979f491cdcbf7a8420f70ac179c4cda23a1c59a30fd6c3a7286"
+        },
+        {
+          "source": "transport/features.csv",
+          "target": "features.csv",
+          "bytes": 69035,
+          "sha256": "4cd7d5fac5ad0ae8ff795ad1051f65efffae1d85b11fd5e1e81bc39817e48082"
+        },
+        {
+          "source": "transport/land.json",
+          "target": "land.json",
+          "bytes": 452619,
+          "sha256": "e01f4ef4d038dd6f1ca53e870a4dc0fbc8c5fd2cbea239ad811e6de156b62528"
+        },
+        {
+          "source": "transport/validation1961.csv",
+          "target": "validation1961.csv",
+          "bytes": 137723,
+          "sha256": "566bf5b619a524e3ae6fc61793441f0d59259a5b14aa6c9ee2e0ea3892d47b46"
+        },
+        {
+          "source": "transport/validation1988.csv",
+          "target": "validation1988.csv",
+          "bytes": 147156,
+          "sha256": "df1d6e65516e3ebceb0bb0a5eafe3657280aac0c6ab0bbed87d17a4c8b3f8f7e"
+        },
+        {
+          "source": "transport/validation1999.csv",
+          "target": "validation1999.csv",
+          "bytes": 142119,
+          "sha256": "b935f02602d57c107323ac41c8aeaa357ebdc0d4f0fdad1294433169a184ad6a"
+        },
+        {
+          "source": "transport/validation2014.csv",
+          "target": "validation2014.csv",
+          "bytes": 134855,
+          "sha256": "e515a45a2cc1fb47cf27107593a9f616befb65f050e6b0e6635a8ffd17690771"
+        },
+        {
+          "source": "transport/validation2025.csv",
+          "target": "validation2025.csv",
+          "bytes": 136428,
+          "sha256": "1a8a757cf6f54b705ff902c3bff43af0d58be887d3f1863e057907c785608d53"
+        },
+        {
+          "source": "transport/calc/1960-4.npz",
+          "target": "calc/1960-4.npz",
+          "bytes": 40431,
+          "sha256": "77c5075dd040a9eab469465c5ad630c51e9a729af030ec642c6f61d530bbb273"
+        },
+        {
+          "source": "transport/calc/1960-8.npz",
+          "target": "calc/1960-8.npz",
+          "bytes": 41008,
+          "sha256": "6836dfb1d84bfbff853e639acb2c310cafc276ad139f4aa77b6632a6e1a91601"
+        },
+        {
+          "source": "transport/calc/1961-4.npz",
+          "target": "calc/1961-4.npz",
+          "bytes": 322556,
+          "sha256": "27b957251dbce08e9a86e47bc19f572731414a77160fb8192b3caedf2078f957"
+        },
+        {
+          "source": "transport/calc/1961-8.npz",
+          "target": "calc/1961-8.npz",
+          "bytes": 329148,
+          "sha256": "1452f4ba05cbd3e6b902826066a6d780d396c419e15c2b0a3e5d3984198714f7"
+        },
+        {
+          "source": "transport/calc/1962-4.npz",
+          "target": "calc/1962-4.npz",
+          "bytes": 325609,
+          "sha256": "e467085baf7e309d06334a800686897d0d61b1a03c68997c1ad2a3163361d26d"
+        },
+        {
+          "source": "transport/calc/1962-8.npz",
+          "target": "calc/1962-8.npz",
+          "bytes": 331982,
+          "sha256": "4504eb82b5da6b1615be401c08e9ca462bb2e38c47749cbb00430623762950ba"
+        },
+        {
+          "source": "transport/calc/1963-4.npz",
+          "target": "calc/1963-4.npz",
+          "bytes": 316581,
+          "sha256": "29cf87897d834cfd030cbc5bdaa271d2b752ed9082e8deee951b6876ca1283cf"
+        },
+        {
+          "source": "transport/calc/1963-8.npz",
+          "target": "calc/1963-8.npz",
+          "bytes": 322725,
+          "sha256": "2c1d917b3e3e700ca8583e3f38d90ee0667e758d45bf9a622299a265e5a1aa00"
+        },
+        {
+          "source": "transport/calc/1964-4.npz",
+          "target": "calc/1964-4.npz",
+          "bytes": 322948,
+          "sha256": "d8af522828a46ebcff11fc7bc2d67c569e24e8896724eedd3d3c709904447adc"
+        },
+        {
+          "source": "transport/calc/1964-8.npz",
+          "target": "calc/1964-8.npz",
+          "bytes": 329245,
+          "sha256": "4973873c19c262c0a25b95de267d56da48cfe36fd8f477964b574736d88e7d48"
+        },
+        {
+          "source": "transport/calc/1965-4.npz",
+          "target": "calc/1965-4.npz",
+          "bytes": 321982,
+          "sha256": "5cf4dcece8c8c8e84c339acbbca064406c6ef2cc68ee75152ea734d74cc2bfe1"
+        },
+        {
+          "source": "transport/calc/1965-8.npz",
+          "target": "calc/1965-8.npz",
+          "bytes": 328389,
+          "sha256": "79bdbc879ca99229fbd011a0a141bb6587493e6eded1a9b005ad9f6eaa2eeed2"
+        },
+        {
+          "source": "transport/calc/1966-4.npz",
+          "target": "calc/1966-4.npz",
+          "bytes": 321131,
+          "sha256": "f40ccf6f96ee54d23d215a38011a84e241d962f2d16e418980c37b465f77c841"
+        },
+        {
+          "source": "transport/calc/1966-8.npz",
+          "target": "calc/1966-8.npz",
+          "bytes": 327292,
+          "sha256": "cce8a19a5a9a2395162f0637abb2a41d21dcba4bdc4df4d5694871759ca41458"
+        },
+        {
+          "source": "transport/calc/1967-4.npz",
+          "target": "calc/1967-4.npz",
+          "bytes": 321009,
+          "sha256": "0e1f0de165b8faa0d56d8297b9ead0e5c52358d3f6576a4187d31c902416b633"
+        },
+        {
+          "source": "transport/calc/1967-8.npz",
+          "target": "calc/1967-8.npz",
+          "bytes": 327224,
+          "sha256": "786a27f277e25a9434c016bade23032a467b8f99e0dfd54d34420a5a8eac4da6"
+        },
+        {
+          "source": "transport/calc/1968-4.npz",
+          "target": "calc/1968-4.npz",
+          "bytes": 320802,
+          "sha256": "25756d6e8a71043f94da5a52c03a7372726bc420b79cf7b7ce3702adadf80199"
+        },
+        {
+          "source": "transport/calc/1968-8.npz",
+          "target": "calc/1968-8.npz",
+          "bytes": 327011,
+          "sha256": "58a3af2fcebbc7e325edf8e11a263eb49ad447423df16f964859a79976097c62"
+        },
+        {
+          "source": "transport/calc/1969-4.npz",
+          "target": "calc/1969-4.npz",
+          "bytes": 317592,
+          "sha256": "2c9a13e8542f95a562bec781170a8079f8fa46837bb99d9fe054add8b5818e99"
+        },
+        {
+          "source": "transport/calc/1969-8.npz",
+          "target": "calc/1969-8.npz",
+          "bytes": 323541,
+          "sha256": "fd3b16fb25990709730344cfa787b975736b0fbca0a99be963e5b84f165a1a85"
+        },
+        {
+          "source": "transport/calc/1970-4.npz",
+          "target": "calc/1970-4.npz",
+          "bytes": 321489,
+          "sha256": "db1dafec721f27c9e72cbb53cae46e7d9b753e1a4ef1cd134aaadb17eab62fa1"
+        },
+        {
+          "source": "transport/calc/1970-8.npz",
+          "target": "calc/1970-8.npz",
+          "bytes": 327506,
+          "sha256": "d9d0bb204d18363f230fbb3707d1afd81411d2dd03e7dfb83fc7fe86e2490ff5"
+        },
+        {
+          "source": "transport/calc/1971-4.npz",
+          "target": "calc/1971-4.npz",
+          "bytes": 321419,
+          "sha256": "994c32a04d158ecfd0873f25ce9fc0943489b692668e05be588e498d07c0d3d5"
+        },
+        {
+          "source": "transport/calc/1971-8.npz",
+          "target": "calc/1971-8.npz",
+          "bytes": 327819,
+          "sha256": "6969f398a198f78ecd377ef0fd5c79c1d4a6d8425686f71c6d6653826b382d0f"
+        },
+        {
+          "source": "transport/calc/1972-4.npz",
+          "target": "calc/1972-4.npz",
+          "bytes": 314340,
+          "sha256": "64ced41e348d8b75278bfaf731a9a7229b62eb09dff5c7ae2813e3dad12442f3"
+        },
+        {
+          "source": "transport/calc/1972-8.npz",
+          "target": "calc/1972-8.npz",
+          "bytes": 320454,
+          "sha256": "42be2509253d1dcc42d71a80e52a40e343b2edf57ce245906a7707bf3556b7fb"
+        },
+        {
+          "source": "transport/calc/1973-4.npz",
+          "target": "calc/1973-4.npz",
+          "bytes": 326727,
+          "sha256": "45419fadfb4de481518e445c7288e847334b9fb7d871728d6d2927fb05778140"
+        },
+        {
+          "source": "transport/calc/1973-8.npz",
+          "target": "calc/1973-8.npz",
+          "bytes": 333020,
+          "sha256": "cafa265afe9d936a52cc594f30ba12fd43990f6cdcdbb1f3e0abf53ae27d86c3"
+        },
+        {
+          "source": "transport/calc/1974-4.npz",
+          "target": "calc/1974-4.npz",
+          "bytes": 321426,
+          "sha256": "7ebcbcfbc31dcce9dffecce90ba5159a4b9849d63ff768cea066583ebf714858"
+        },
+        {
+          "source": "transport/calc/1974-8.npz",
+          "target": "calc/1974-8.npz",
+          "bytes": 328028,
+          "sha256": "42946b2545f2a5b7726ac9a72661f801cd70e08e7c7ea47a8dc9c0c436011f5f"
+        },
+        {
+          "source": "transport/calc/1975-4.npz",
+          "target": "calc/1975-4.npz",
+          "bytes": 322756,
+          "sha256": "1f7ac0a0d81adaa6b467f153fefdd5fa3a3ce7ac0fe14e26bf6c65d8b084d059"
+        },
+        {
+          "source": "transport/calc/1975-8.npz",
+          "target": "calc/1975-8.npz",
+          "bytes": 329380,
+          "sha256": "c2f4794eea4e500589345abc7a79a83bd8f2ce1e301623db0114a6caf76c7bcc"
+        },
+        {
+          "source": "transport/calc/1976-4.npz",
+          "target": "calc/1976-4.npz",
+          "bytes": 322472,
+          "sha256": "fc934e51f0a5f6efd08e88886441dc488fcd58c24f5f4e1a4908b1200c6646a6"
+        },
+        {
+          "source": "transport/calc/1976-8.npz",
+          "target": "calc/1976-8.npz",
+          "bytes": 328923,
+          "sha256": "f78b377dd94c31d227304233c04d9a7434a89239235896cfc4bbe5fb695ac8a2"
+        },
+        {
+          "source": "transport/calc/1977-4.npz",
+          "target": "calc/1977-4.npz",
+          "bytes": 320801,
+          "sha256": "d821ac735dd0552acec00f1fce97c82f18e2d880761502fa44789522d2566fa1"
+        },
+        {
+          "source": "transport/calc/1977-8.npz",
+          "target": "calc/1977-8.npz",
+          "bytes": 327117,
+          "sha256": "fbd39e6a34e29423fa97331746bbafc1129ad87696f8d1699cb8bbdcd628daa4"
+        },
+        {
+          "source": "transport/calc/1978-4.npz",
+          "target": "calc/1978-4.npz",
+          "bytes": 319899,
+          "sha256": "7ecce46885f1f32aa7a9a662883de6afe5f19f1877cb4100c6f98542424f0f55"
+        },
+        {
+          "source": "transport/calc/1978-8.npz",
+          "target": "calc/1978-8.npz",
+          "bytes": 326137,
+          "sha256": "0683e17db92b8fd189f8cd284eefedf3c75586f32e31e6e40fe6193e326d33a9"
+        },
+        {
+          "source": "transport/calc/1979-4.npz",
+          "target": "calc/1979-4.npz",
+          "bytes": 320897,
+          "sha256": "d559088ac70426b47a9d57b49a3c2bfa8079d0595aa23656359756e24d4602e0"
+        },
+        {
+          "source": "transport/calc/1979-8.npz",
+          "target": "calc/1979-8.npz",
+          "bytes": 327016,
+          "sha256": "a652641e0372e2dafa523005676d7194e1682227c0b8df0c026f27b792d425aa"
+        },
+        {
+          "source": "transport/calc/1980-4.npz",
+          "target": "calc/1980-4.npz",
+          "bytes": 325169,
+          "sha256": "8a8f162dc7e149c4ba66f55fa23c5c1def3abeb42daaab8622afad2c1f44073d"
+        },
+        {
+          "source": "transport/calc/1980-8.npz",
+          "target": "calc/1980-8.npz",
+          "bytes": 331857,
+          "sha256": "69fb30440671d6759fe3cc33717ee4d5e26de22517a7c34b7ad0525bd0719d76"
+        },
+        {
+          "source": "transport/calc/1981-4.npz",
+          "target": "calc/1981-4.npz",
+          "bytes": 323965,
+          "sha256": "21fced2f3fb33a6faef80d7498b0c3bc82801858fff4e260baecda4c51f13882"
+        },
+        {
+          "source": "transport/calc/1981-8.npz",
+          "target": "calc/1981-8.npz",
+          "bytes": 330434,
+          "sha256": "dcc4cd222823afe1d11b228df37598e3785cf6772ec62a54fd418b9c87c0b1f1"
+        },
+        {
+          "source": "transport/calc/1982-4.npz",
+          "target": "calc/1982-4.npz",
+          "bytes": 319919,
+          "sha256": "43c67e92f032de7572a3aa79dc9b5ec36a491224fd1a07f1a087d622b46ad942"
+        },
+        {
+          "source": "transport/calc/1982-8.npz",
+          "target": "calc/1982-8.npz",
+          "bytes": 326028,
+          "sha256": "5fbb9d4d0b04dfb8488e00ff6b5a4bc57fdd207d3d836cd4348d3092a575482b"
+        },
+        {
+          "source": "transport/calc/1983-4.npz",
+          "target": "calc/1983-4.npz",
+          "bytes": 326667,
+          "sha256": "5e1cb717179a51389287f61ca3fee9b0a14de05e42aba51bbb73a7492bbc3ed4"
+        },
+        {
+          "source": "transport/calc/1983-8.npz",
+          "target": "calc/1983-8.npz",
+          "bytes": 333180,
+          "sha256": "312f825e2e8f0fa31c8f65260037c0c244346d7fea5e01924b25e1b6efc6c05f"
+        },
+        {
+          "source": "transport/calc/1984-4.npz",
+          "target": "calc/1984-4.npz",
+          "bytes": 321451,
+          "sha256": "2e23f3ca3e7064d50e27ad4651ae06cd6672b4067a0c763d628fe8ac838d11ae"
+        },
+        {
+          "source": "transport/calc/1984-8.npz",
+          "target": "calc/1984-8.npz",
+          "bytes": 327571,
+          "sha256": "5804a661049ce6b228a55974cb8a8fc343df970e1045cb7a7ff5f54663cf4735"
+        },
+        {
+          "source": "transport/calc/1985-4.npz",
+          "target": "calc/1985-4.npz",
+          "bytes": 318931,
+          "sha256": "8708d9956247c43d9ad69b37008fbd22f5f848461858ab1419216a9a3249c748"
+        },
+        {
+          "source": "transport/calc/1985-8.npz",
+          "target": "calc/1985-8.npz",
+          "bytes": 324851,
+          "sha256": "291724a98f7e43f581b31df9aa5ccd1e82833ec779b5d956820ee67013f7d1fe"
+        },
+        {
+          "source": "transport/calc/1986-4.npz",
+          "target": "calc/1986-4.npz",
+          "bytes": 318246,
+          "sha256": "bdc5e5070407616dfd73bb628dcff645260d734321ec78f2e11936f30eaabc4a"
+        },
+        {
+          "source": "transport/calc/1986-8.npz",
+          "target": "calc/1986-8.npz",
+          "bytes": 324345,
+          "sha256": "fb00466d234497f35131f11b354c98f071f6f1d6bd6663ddb8e788e0a003c173"
+        },
+        {
+          "source": "transport/calc/1987-4.npz",
+          "target": "calc/1987-4.npz",
+          "bytes": 319193,
+          "sha256": "79f3de67492e0756e896b040737463395c01ec070bafa39c4e66d2e5edb4c818"
+        },
+        {
+          "source": "transport/calc/1987-8.npz",
+          "target": "calc/1987-8.npz",
+          "bytes": 325406,
+          "sha256": "e682f4a2c22a9f8c17055a96bbd5b236e73bbc47d688f45d3675c32bec1448f3"
+        },
+        {
+          "source": "transport/calc/1988-4.npz",
+          "target": "calc/1988-4.npz",
+          "bytes": 321108,
+          "sha256": "4517634cb748ae7a6adcb111dc2f976e16de957590c588d418360f162f15347a"
+        },
+        {
+          "source": "transport/calc/1988-8.npz",
+          "target": "calc/1988-8.npz",
+          "bytes": 327219,
+          "sha256": "08d60c05e0a8a76be3bd9bcaa44612342bb350936f0d21c1178737ef4373e458"
+        },
+        {
+          "source": "transport/calc/1989-4.npz",
+          "target": "calc/1989-4.npz",
+          "bytes": 323778,
+          "sha256": "41bc2336d2d5badc87650003555bb661fb5892b7259c678b96f273d2983010a0"
+        },
+        {
+          "source": "transport/calc/1989-8.npz",
+          "target": "calc/1989-8.npz",
+          "bytes": 329856,
+          "sha256": "3b8512cdcb1a50c7e400f208f1379a3cd2cead320374e89f272dbcd3c962156d"
+        },
+        {
+          "source": "transport/calc/1990-4.npz",
+          "target": "calc/1990-4.npz",
+          "bytes": 320778,
+          "sha256": "c519db173c27378ec26568fbf402bd80956899c607ea2f377db9b91253089ebf"
+        },
+        {
+          "source": "transport/calc/1990-8.npz",
+          "target": "calc/1990-8.npz",
+          "bytes": 327029,
+          "sha256": "3178cdc6e282035bc9cc2e1c50536dfe8f745fc561f3a7235a09e332c8851a60"
+        },
+        {
+          "source": "transport/calc/1991-4.npz",
+          "target": "calc/1991-4.npz",
+          "bytes": 321986,
+          "sha256": "f9bb4b112051ed98951f7f60cccf32dab3413830615c5999f118d5001650699a"
+        },
+        {
+          "source": "transport/calc/1991-8.npz",
+          "target": "calc/1991-8.npz",
+          "bytes": 328345,
+          "sha256": "1d17612ad8439cdbdc91251cabf12fcd755fd035568100a1492efb188bb452fa"
+        },
+        {
+          "source": "transport/calc/1992-4.npz",
+          "target": "calc/1992-4.npz",
+          "bytes": 321008,
+          "sha256": "b7460d8604336cea3bb879126abdc4a41f8b4781121371101c546f18bcbd193a"
+        },
+        {
+          "source": "transport/calc/1992-8.npz",
+          "target": "calc/1992-8.npz",
+          "bytes": 327164,
+          "sha256": "51044c159e1d49a7024047f6df86c19d3b86863f98ea9ed93a2f5a0b0b5f338a"
+        },
+        {
+          "source": "transport/calc/1993-4.npz",
+          "target": "calc/1993-4.npz",
+          "bytes": 321847,
+          "sha256": "b4ab9cd322b96f0d533e777834b3ea7028ad0a5079feb92b7c1984163dc0194a"
+        },
+        {
+          "source": "transport/calc/1993-8.npz",
+          "target": "calc/1993-8.npz",
+          "bytes": 328171,
+          "sha256": "c99b53084705fc82e1f5f60cfc6bb7cef5ca096108700e7d3f3142e788e32276"
+        },
+        {
+          "source": "transport/calc/1994-4.npz",
+          "target": "calc/1994-4.npz",
+          "bytes": 320828,
+          "sha256": "d3a3f52ecbd6aa1dc68f09814ee7ef155f43ae3ffac9acb62ec67d46ab20e15a"
+        },
+        {
+          "source": "transport/calc/1994-8.npz",
+          "target": "calc/1994-8.npz",
+          "bytes": 327154,
+          "sha256": "83e735f244170ea00657885423501493d40aaa4ca4859ba27c865b3bfcd10869"
+        },
+        {
+          "source": "transport/calc/1995-4.npz",
+          "target": "calc/1995-4.npz",
+          "bytes": 326950,
+          "sha256": "ef3822dcd85f639639704dcf9fb828f029cc948853159c391b67d5e416df148f"
+        },
+        {
+          "source": "transport/calc/1995-8.npz",
+          "target": "calc/1995-8.npz",
+          "bytes": 333270,
+          "sha256": "8fba210651a7d69bf8c360ac5a5a79a838715219ef3ca2ab0510c9ac928bf93d"
+        },
+        {
+          "source": "transport/calc/1996-4.npz",
+          "target": "calc/1996-4.npz",
+          "bytes": 317546,
+          "sha256": "d4614cd5389d96da680786edaefa668efcc1945a150198f2b45a05eb99f5887b"
+        },
+        {
+          "source": "transport/calc/1996-8.npz",
+          "target": "calc/1996-8.npz",
+          "bytes": 323650,
+          "sha256": "f18c72cb9d3e9728fdd7a865592293f6992bb98bda36943f446df7c13d653b61"
+        },
+        {
+          "source": "transport/calc/1997-4.npz",
+          "target": "calc/1997-4.npz",
+          "bytes": 321986,
+          "sha256": "d6451c26780c52d4d3225975b85d38489e586796d3ecf3925465d07cb0a48333"
+        },
+        {
+          "source": "transport/calc/1997-8.npz",
+          "target": "calc/1997-8.npz",
+          "bytes": 328287,
+          "sha256": "dcb24690f2958b3615894dedffbc8dc0d4c9f4e05da25ad4ec02fc7674e883a5"
+        },
+        {
+          "source": "transport/calc/1998-4.npz",
+          "target": "calc/1998-4.npz",
+          "bytes": 322148,
+          "sha256": "1a241f0742993a4fcb54368ad8ec63f68d0f50bc367b84c49a79b1d5431ee2e9"
+        },
+        {
+          "source": "transport/calc/1998-8.npz",
+          "target": "calc/1998-8.npz",
+          "bytes": 328338,
+          "sha256": "7c18772578fe51b65f43cbea59fc56b6207cf41986940910c052ee08a0f7fa05"
+        },
+        {
+          "source": "transport/calc/1999-4.npz",
+          "target": "calc/1999-4.npz",
+          "bytes": 320542,
+          "sha256": "a205edd1552702915d3872f3a75bdcbf32e42d838b739a1deda2af498053018b"
+        },
+        {
+          "source": "transport/calc/1999-8.npz",
+          "target": "calc/1999-8.npz",
+          "bytes": 326611,
+          "sha256": "420342ecb484a4170d4d6b219b8dc8c4482623ebd6bc4b0d60c9b6d7c15fbd90"
+        },
+        {
+          "source": "transport/calc/2000-4.npz",
+          "target": "calc/2000-4.npz",
+          "bytes": 316808,
+          "sha256": "73d9b219aef7706f2df08f4074626f02bd120c57c155b4a37eb00d0fa4b9e27f"
+        },
+        {
+          "source": "transport/calc/2000-8.npz",
+          "target": "calc/2000-8.npz",
+          "bytes": 323043,
+          "sha256": "5aa864c9a817387f99658fbf51aa818b206c923103a12a6e3c2f5635d4711d1a"
+        },
+        {
+          "source": "transport/calc/2001-4.npz",
+          "target": "calc/2001-4.npz",
+          "bytes": 321091,
+          "sha256": "d0df11fbeb06221c23c6dd9601e27367bd1bc4423eea7a984a3e69639297d968"
+        },
+        {
+          "source": "transport/calc/2001-8.npz",
+          "target": "calc/2001-8.npz",
+          "bytes": 327229,
+          "sha256": "52cb816b5aa28a5bd2909d3c2391fba2362d67fe288ae6f8628702c58db84513"
+        },
+        {
+          "source": "transport/calc/2002-4.npz",
+          "target": "calc/2002-4.npz",
+          "bytes": 321540,
+          "sha256": "6898b444c62bd3ff11bee4bde03e695b63842ee7b3805be325a69fc1255259b2"
+        },
+        {
+          "source": "transport/calc/2002-8.npz",
+          "target": "calc/2002-8.npz",
+          "bytes": 327955,
+          "sha256": "311ecec26c02135d3dfa59e31511d6585c3ddbfea1d33e4a5ed8af4359783e14"
+        },
+        {
+          "source": "transport/calc/2003-4.npz",
+          "target": "calc/2003-4.npz",
+          "bytes": 321760,
+          "sha256": "6f7fdf7bf2c5267e1480ec8a5b248e350c4c8ed6edfdf8f9ee1ae06d70d985fa"
+        },
+        {
+          "source": "transport/calc/2003-8.npz",
+          "target": "calc/2003-8.npz",
+          "bytes": 328140,
+          "sha256": "4bb32ec13a325196220fa94f6e8b4bdcf21b4c5e957e6beb6872e5f6942e0a72"
+        },
+        {
+          "source": "transport/calc/2004-4.npz",
+          "target": "calc/2004-4.npz",
+          "bytes": 322260,
+          "sha256": "a18431823898372dd7e68a66964ab8d5fda495d11c815a7fad20d446537c2726"
+        },
+        {
+          "source": "transport/calc/2004-8.npz",
+          "target": "calc/2004-8.npz",
+          "bytes": 328558,
+          "sha256": "3a27d7665ae022b4a6d05da373ead63434dc7e4538de177693288f55aa83f1f9"
+        },
+        {
+          "source": "transport/calc/2005-4.npz",
+          "target": "calc/2005-4.npz",
+          "bytes": 322648,
+          "sha256": "0748df45632859c7f08313db8f637280e3f92c416a08b0461e0bd96787674172"
+        },
+        {
+          "source": "transport/calc/2005-8.npz",
+          "target": "calc/2005-8.npz",
+          "bytes": 328972,
+          "sha256": "e04598fa8a72605d4acf44a91253c107b6b241066370168973d6d72500bcc737"
+        },
+        {
+          "source": "transport/calc/2006-4.npz",
+          "target": "calc/2006-4.npz",
+          "bytes": 320099,
+          "sha256": "3e551a8c1b92f02f4083d932ba0d1e8e8bdc6011be98d2d9daed86b73957b5b8"
+        },
+        {
+          "source": "transport/calc/2006-8.npz",
+          "target": "calc/2006-8.npz",
+          "bytes": 326315,
+          "sha256": "3dad01b12bc3fec3e9e45371453ab7bb817920a2bdaebc1d839e9315ea3aabfd"
+        },
+        {
+          "source": "transport/calc/2007-4.npz",
+          "target": "calc/2007-4.npz",
+          "bytes": 324494,
+          "sha256": "1d8caef232dad032924c455f094b79d59e4c7f1860d42a93eb2908510190f933"
+        },
+        {
+          "source": "transport/calc/2007-8.npz",
+          "target": "calc/2007-8.npz",
+          "bytes": 331105,
+          "sha256": "aafb33182f7e2896755483656950b76f27aa3796bda52ee4faecaf8b7bcd3fba"
+        },
+        {
+          "source": "transport/calc/2008-4.npz",
+          "target": "calc/2008-4.npz",
+          "bytes": 317853,
+          "sha256": "8046e1c82f415974c116429cc086021bfe3cd3be88331c5633ac13ddd5e9c386"
+        },
+        {
+          "source": "transport/calc/2008-8.npz",
+          "target": "calc/2008-8.npz",
+          "bytes": 324176,
+          "sha256": "47241afa89b13cc8fc6a19282460cf55d38b0ea0dff041d4551bcd1521cf37ac"
+        },
+        {
+          "source": "transport/calc/2009-4.npz",
+          "target": "calc/2009-4.npz",
+          "bytes": 318461,
+          "sha256": "cf2d3fe666547bcc7210631263ea311b269e1e9f064c86d9e2f6a62b12a03ac1"
+        },
+        {
+          "source": "transport/calc/2009-8.npz",
+          "target": "calc/2009-8.npz",
+          "bytes": 324568,
+          "sha256": "6179d67823ff2f42fda514856c5a0cf56777ca502e9e6ea1026454ee629d689d"
+        },
+        {
+          "source": "transport/calc/2010-4.npz",
+          "target": "calc/2010-4.npz",
+          "bytes": 322176,
+          "sha256": "13b43ba4e74bf1e2ff60c89b6d10a78d8b60e0a017dd0b213175a154555aef24"
+        },
+        {
+          "source": "transport/calc/2010-8.npz",
+          "target": "calc/2010-8.npz",
+          "bytes": 328597,
+          "sha256": "4da985f963a5dee0286e7cef3301173b57bb56409d5d95ea49a92afbbbbdd410"
+        },
+        {
+          "source": "transport/calc/2011-4.npz",
+          "target": "calc/2011-4.npz",
+          "bytes": 318428,
+          "sha256": "26672395c631ef392aab1ea4352f43c98e17431cb341e37cda1fdc55018d429a"
+        },
+        {
+          "source": "transport/calc/2011-8.npz",
+          "target": "calc/2011-8.npz",
+          "bytes": 324503,
+          "sha256": "c22e09c3fd310d49179e3234bdb5afefb3c64b9850652fb4f695ec75a62bb85a"
+        },
+        {
+          "source": "transport/calc/2012-4.npz",
+          "target": "calc/2012-4.npz",
+          "bytes": 322280,
+          "sha256": "40805270cf336a77d53953c5f19ccab9daad4ace222ab1f2ec4a62e68cdf2721"
+        },
+        {
+          "source": "transport/calc/2012-8.npz",
+          "target": "calc/2012-8.npz",
+          "bytes": 328477,
+          "sha256": "4788d25ca7e403b7e9eab017d5e1f17d13c7f2291afde089352fa5f033200448"
+        },
+        {
+          "source": "transport/calc/2013-4.npz",
+          "target": "calc/2013-4.npz",
+          "bytes": 321624,
+          "sha256": "b16c50db3f81515c59d7906017f0a4f9f71c518dcad1f7cb92c724774a223093"
+        },
+        {
+          "source": "transport/calc/2013-8.npz",
+          "target": "calc/2013-8.npz",
+          "bytes": 327926,
+          "sha256": "94fe5303692166ee5c1477dc1cd8f34963823eb99ca47263f7369b6f8fb6de6b"
+        },
+        {
+          "source": "transport/calc/2014-4.npz",
+          "target": "calc/2014-4.npz",
+          "bytes": 313299,
+          "sha256": "64c922db4bad82ecd9a65b222f08cd1a31fcffbacb0e826b5ea97dc61af3661d"
+        },
+        {
+          "source": "transport/calc/2014-8.npz",
+          "target": "calc/2014-8.npz",
+          "bytes": 319520,
+          "sha256": "f79c83d3f6f583f14f885ff05c01c516aac87efd9bcef2095f6e53090fe9c92b"
+        },
+        {
+          "source": "transport/calc/2015-4.npz",
+          "target": "calc/2015-4.npz",
+          "bytes": 320492,
+          "sha256": "8ece8947bcb8c10e491ea15d4f411a5233cb672254957e372a4557d78e354a63"
+        },
+        {
+          "source": "transport/calc/2015-8.npz",
+          "target": "calc/2015-8.npz",
+          "bytes": 326709,
+          "sha256": "05507dd400fd17a5e9a72c9cc9c3c28fd1293d9e5f6d3692a53b0aacefce899a"
+        },
+        {
+          "source": "transport/calc/2016-4.npz",
+          "target": "calc/2016-4.npz",
+          "bytes": 317803,
+          "sha256": "9c3814a6ed14ecc1b190383f8566e765952b303761661b7a61d5f7080a66fdce"
+        },
+        {
+          "source": "transport/calc/2016-8.npz",
+          "target": "calc/2016-8.npz",
+          "bytes": 323855,
+          "sha256": "37241ce5a7e09536cf63714304bf3cbbf06f35645829dfa8dbce9c50eaf295f1"
+        },
+        {
+          "source": "transport/calc/2017-4.npz",
+          "target": "calc/2017-4.npz",
+          "bytes": 321707,
+          "sha256": "992449536acb7c27b64ad32b5fcc95182f6da0b03b01c01369d4a52c40a84729"
+        },
+        {
+          "source": "transport/calc/2017-8.npz",
+          "target": "calc/2017-8.npz",
+          "bytes": 327916,
+          "sha256": "82b6866c2e4b67645319bfac1717e8803f3ad60bd0df40cd8a85d273b4bc9174"
+        },
+        {
+          "source": "transport/calc/2018-4.npz",
+          "target": "calc/2018-4.npz",
+          "bytes": 315135,
+          "sha256": "3550f99bbde7d5713a3fde6d98b13ad3e30960c65ad237e64a910f7fb0a9a637"
+        },
+        {
+          "source": "transport/calc/2018-8.npz",
+          "target": "calc/2018-8.npz",
+          "bytes": 321069,
+          "sha256": "e4f5829fca3f0217729006975d704c297dc14c8bfda26c9169c7cc57f3c34ad1"
+        },
+        {
+          "source": "transport/calc/2019-4.npz",
+          "target": "calc/2019-4.npz",
+          "bytes": 320284,
+          "sha256": "74da100ca8ea762a8ce213e8f36b161fe5b3d17731778acf1efe93bde9e79430"
+        },
+        {
+          "source": "transport/calc/2019-8.npz",
+          "target": "calc/2019-8.npz",
+          "bytes": 326592,
+          "sha256": "0c9a258321663e068f940077d7044f715067f7a93e7cd8a7e2e7fd070a7ba14e"
+        },
+        {
+          "source": "transport/calc/2020-4.npz",
+          "target": "calc/2020-4.npz",
+          "bytes": 319224,
+          "sha256": "de5e28284f18b06405f941bb8e9a2cb9ce2604d7d559d1f308d3769055dc6d1f"
+        },
+        {
+          "source": "transport/calc/2020-8.npz",
+          "target": "calc/2020-8.npz",
+          "bytes": 325680,
+          "sha256": "86607d51b122a7a0fa4202e7c61a0aff818e216ab316986b54eb808aeeab3ac9"
+        },
+        {
+          "source": "transport/calc/2021-4.npz",
+          "target": "calc/2021-4.npz",
+          "bytes": 320609,
+          "sha256": "d721926d157e7fa314c59d452e2a8096365694ca4fd33096c70acb49dcf0753e"
+        },
+        {
+          "source": "transport/calc/2021-8.npz",
+          "target": "calc/2021-8.npz",
+          "bytes": 327024,
+          "sha256": "fafa23c48c1be8259dcb68f76d31c35981fc069f2f63273f16783adf24fa7006"
+        },
+        {
+          "source": "transport/calc/2022-4.npz",
+          "target": "calc/2022-4.npz",
+          "bytes": 316783,
+          "sha256": "d35d0b06d45992b0defeca4b25106cc42aea5ba1056d863d294033b111568f34"
+        },
+        {
+          "source": "transport/calc/2022-8.npz",
+          "target": "calc/2022-8.npz",
+          "bytes": 322923,
+          "sha256": "472d0671341d0cc7eee3909525f4398c3f1b8ecba14069a54eae67a1ed99e570"
+        },
+        {
+          "source": "transport/calc/2023-4.npz",
+          "target": "calc/2023-4.npz",
+          "bytes": 319265,
+          "sha256": "77245be335b0c257bc2d2a70810a6c28b578e3e6fdf61010af7c7068e3ff4511"
+        },
+        {
+          "source": "transport/calc/2023-8.npz",
+          "target": "calc/2023-8.npz",
+          "bytes": 325504,
+          "sha256": "2d2c4faa85f2cd34f0273c45c136952303cc70d8f9a0c21398b8e8fb9dea1f30"
+        },
+        {
+          "source": "transport/calc/2024-4.npz",
+          "target": "calc/2024-4.npz",
+          "bytes": 316753,
+          "sha256": "f9c440fdaff9d0a56e38f1065dfc0d8c984e800de48d5f073daa170bc6f49372"
+        },
+        {
+          "source": "transport/calc/2024-8.npz",
+          "target": "calc/2024-8.npz",
+          "bytes": 322872,
+          "sha256": "c6096af048d7307ffd101ca36d0f3e76c337637fbd84793305f1b0e6f51c2166"
+        },
+        {
+          "source": "transport/calc/2025-4.npz",
+          "target": "calc/2025-4.npz",
+          "bytes": 319377,
+          "sha256": "332c3091780fa9703b819245baf905b25fd1f7c34e3d3713efac1fab5251b96c"
+        },
+        {
+          "source": "transport/calc/2025-8.npz",
+          "target": "calc/2025-8.npz",
+          "bytes": 325429,
+          "sha256": "d741b1fca44c14d637005fcbad8f90e0bd446c197e05e617cddb332c09966f59"
+        }
+      ],
+      "commands": [
+        [
+          "compile_data.py"
+        ],
+        [
+          "analyze.py"
+        ],
+        [
+          "transfer.py"
+        ],
+        [
+          "summarize.py"
+        ],
+        [
+          "alignment.py"
+        ],
+        [
+          "atlas.py"
+        ],
+        [
+          "validate.py"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "transport/station_results.csv",
+          "target": "station_results.csv",
+          "bytes": 320575,
+          "sha256": "063a4d0c4e3309c5968d97b0349ea65ff9e10926efbdc18376355f26a3ff01ed"
+        },
+        {
+          "source": "transport/seasonal_history.csv",
+          "target": "seasonal_history.csv",
+          "bytes": 14253432,
+          "sha256": "ac4addf0f9c01cc6befc5c7fa642885fd0df63ed46c0c25f4c3640b604647b64"
+        },
+        {
+          "source": "transport/transfer.csv",
+          "target": "transfer.csv",
+          "bytes": 3326,
+          "sha256": "1e02826bb3a33ffef17d81cc079f69867024e771e192b2d98342631b52fa6fe5"
+        },
+        {
+          "source": "transport/alignment.csv",
+          "target": "alignment.csv",
+          "bytes": 701,
+          "sha256": "6b31c3b0a9f9698a06fc66f910deb5b6b5f012ab4ffbbb95d2ef2e125b6937f6"
+        },
+        {
+          "source": "transport/transport.html",
+          "target": "transport.html",
+          "bytes": 8900437,
+          "sha256": "2f058efef39912b1787af0c8d535ccfd73214c9678023fe60fe5d089b064f639"
+        }
+      ]
+    },
+    "08-origins": {
+      "inputs": [
+        {
+          "source": "origins/stations.csv",
+          "target": "stations.csv",
+          "bytes": 11030,
+          "sha256": "e580a5f95df38bb85b6243d64aeef47ba69106b1ac9f9cc2d4cbe1c5894b4742"
+        },
+        {
+          "source": "origins/geo.csv",
+          "target": "geo.csv",
+          "bytes": 14159,
+          "sha256": "fd3f5a01e7ee8b265850c3e63ce1c99e9c3aa5623cecd405e526abd9aa783ab3"
+        },
+        {
+          "source": "origins/temperatures.csv",
+          "target": "temperatures.csv",
+          "bytes": 713472,
+          "sha256": "3a368c2239265979f491cdcbf7a8420f70ac179c4cda23a1c59a30fd6c3a7286"
+        },
+        {
+          "source": "origins/features.csv",
+          "target": "features.csv",
+          "bytes": 69035,
+          "sha256": "4cd7d5fac5ad0ae8ff795ad1051f65efffae1d85b11fd5e1e81bc39817e48082"
+        },
+        {
+          "source": "origins/mask.npy",
+          "target": "mask.npy",
+          "bytes": 51840128,
+          "sha256": "87081d3ede5c02bdcc84c1eb96f0bf80636d3bfde2fa2f0efc9de5e3ea6a3bab"
+        },
+        {
+          "source": "origins/ne_50m_admin_0_countries.zip",
+          "target": "ne_50m_admin_0_countries.zip",
+          "bytes": 799734,
+          "sha256": "5fed433373581fa648920435f937d95f2d3c0200e067409c6478dcdf1b853139"
+        },
+        {
+          "source": "origins/density.npy",
+          "target": "density.npy",
+          "bytes": 166016,
+          "sha256": "da6a49466094d81a11d6e2ee933627c6000d90331708a4d57b0cc108507162c1"
+        },
+        {
+          "source": "origins/fixed.npz",
+          "target": "fixed.npz",
+          "bytes": 44290,
+          "sha256": "eeb2211bd722f01a9cadd14a5fc48736ed507c9acc7c9ae7eaadf5eebc118c63"
+        },
+        {
+          "source": "origins/validation.csv",
+          "target": "validation.csv",
+          "bytes": 5916,
+          "sha256": "3ca9894f01c05a3d1e0fe412174be5966c3762fc35e70ba19f66a0d95f743079"
+        },
+        {
+          "source": "origins/stats/1960.npy",
+          "target": "stats/1960.npy",
+          "bytes": 145280,
+          "sha256": "37dd1fd2812f36bc564c9fe7c9cd97867fcc1d3a1dd95076f07b716889735a0e"
+        },
+        {
+          "source": "origins/stats/1961.npy",
+          "target": "stats/1961.npy",
+          "bytes": 1741952,
+          "sha256": "05fcafeee74a011887ead1d12065df2267ba6f7a9c73447a3be8d209cc623e27"
+        },
+        {
+          "source": "origins/stats/1962.npy",
+          "target": "stats/1962.npy",
+          "bytes": 1741952,
+          "sha256": "8afa29c6c1e88140d2daff27e4cb9d58a4a7d80f96b311b6479c0f57f65b6428"
+        },
+        {
+          "source": "origins/stats/1963.npy",
+          "target": "stats/1963.npy",
+          "bytes": 1741952,
+          "sha256": "0f22443afdf7bf967df62d65c290779014ccb070ed3f7268096936e92b8d4323"
+        },
+        {
+          "source": "origins/stats/1964.npy",
+          "target": "stats/1964.npy",
+          "bytes": 1741952,
+          "sha256": "ccfc07d2a04cb9b0ebe89c92c945d3ad2e15fdb46e29aa949395ee633dbbb613"
+        },
+        {
+          "source": "origins/stats/1965.npy",
+          "target": "stats/1965.npy",
+          "bytes": 1741952,
+          "sha256": "d599bf629a9b179e50b8e5ef987ae8c0d8b75c8d98f34c487252ca59d62bc299"
+        },
+        {
+          "source": "origins/stats/1966.npy",
+          "target": "stats/1966.npy",
+          "bytes": 1741952,
+          "sha256": "3eef5a411ccebd25da65797d39e8f0d021285ec697f720c69631794d69213830"
+        },
+        {
+          "source": "origins/stats/1967.npy",
+          "target": "stats/1967.npy",
+          "bytes": 1741952,
+          "sha256": "fb61b422236d8390b3c18a50b711366307ea66f4e983f0b513d28e96ba47ecb1"
+        },
+        {
+          "source": "origins/stats/1968.npy",
+          "target": "stats/1968.npy",
+          "bytes": 1741952,
+          "sha256": "f1b9b38ce3c75b1dda237651f26b34230b183f2aaa5be774c1ea6d05489ac911"
+        },
+        {
+          "source": "origins/stats/1969.npy",
+          "target": "stats/1969.npy",
+          "bytes": 1741952,
+          "sha256": "2646d4e774c7948ac59ace5b24496e0c92732abbe7744081ec1c1f6760ec5f8c"
+        },
+        {
+          "source": "origins/stats/1970.npy",
+          "target": "stats/1970.npy",
+          "bytes": 1741952,
+          "sha256": "64d220d84c51db41721c8a0d46887b001fdea1dea3729f2544c93a1f10be55a7"
+        },
+        {
+          "source": "origins/stats/1971.npy",
+          "target": "stats/1971.npy",
+          "bytes": 1741952,
+          "sha256": "dfb7b8c296acfda6c9ec0907d866794ecae9ed571bcefc32f1af43f2eb9c697a"
+        },
+        {
+          "source": "origins/stats/1972.npy",
+          "target": "stats/1972.npy",
+          "bytes": 1741952,
+          "sha256": "4f8545e49613d0a305414bca1462054713fb6368c962cd955f321811e3441fe6"
+        },
+        {
+          "source": "origins/stats/1973.npy",
+          "target": "stats/1973.npy",
+          "bytes": 1741952,
+          "sha256": "1bb5fd116110a2a305b9eaaf09df66f2b57fdbc64f37033655b1f7980ed6189f"
+        },
+        {
+          "source": "origins/stats/1974.npy",
+          "target": "stats/1974.npy",
+          "bytes": 1741952,
+          "sha256": "8364e9f9675d6179d2c3b1f243c0f3ed4987f795b4163112a94fe0791b63e524"
+        },
+        {
+          "source": "origins/stats/1975.npy",
+          "target": "stats/1975.npy",
+          "bytes": 1741952,
+          "sha256": "4c00e0e2c359776758d12981c86fec37af5df1c78c330ee385686c3abd7ce1b8"
+        },
+        {
+          "source": "origins/stats/1976.npy",
+          "target": "stats/1976.npy",
+          "bytes": 1741952,
+          "sha256": "6a9060ff2f5c02fe94166a535664cec5fe9c06d69bbe074ecebbc526ef0ca566"
+        },
+        {
+          "source": "origins/stats/1977.npy",
+          "target": "stats/1977.npy",
+          "bytes": 1741952,
+          "sha256": "f87a370e239f16fe1096058c928bfcac0b43dbd0c2b40f30c9f97eb73c8bb65e"
+        },
+        {
+          "source": "origins/stats/1978.npy",
+          "target": "stats/1978.npy",
+          "bytes": 1741952,
+          "sha256": "8e2b94990603e7d703ecf1c4a375052aa44f3f918b3f9c0e89aaa733d34e008f"
+        },
+        {
+          "source": "origins/stats/1979.npy",
+          "target": "stats/1979.npy",
+          "bytes": 1741952,
+          "sha256": "2aee5c2d5789d149f5d5f6bc3f26c40d3a150217d2a3e7dec72cb6e58a4a80a1"
+        },
+        {
+          "source": "origins/stats/1980.npy",
+          "target": "stats/1980.npy",
+          "bytes": 1741952,
+          "sha256": "0f5b47f55e9875afb98c861fdfdfca445c00c4ff2d0a4ca2ae2bc8a8916483ff"
+        },
+        {
+          "source": "origins/stats/1981.npy",
+          "target": "stats/1981.npy",
+          "bytes": 1741952,
+          "sha256": "fa7eb0707deaa38e90ee56db9bb5d095e80802a1fe8f42941651ca1cb06b0a09"
+        },
+        {
+          "source": "origins/stats/1982.npy",
+          "target": "stats/1982.npy",
+          "bytes": 1741952,
+          "sha256": "b286ff06506279405284efafb9b4e43e03e97660d1023fadeb4e54b4d5289622"
+        },
+        {
+          "source": "origins/stats/1983.npy",
+          "target": "stats/1983.npy",
+          "bytes": 1741952,
+          "sha256": "0b6360b206f7ea076ea1699ee4e003264747e6c62d17b6a4b5fb7d386c434a78"
+        },
+        {
+          "source": "origins/stats/1984.npy",
+          "target": "stats/1984.npy",
+          "bytes": 1741952,
+          "sha256": "d4ce66e034b4884b024f719d334eea1e4fd6cc997ee37d2f36f48dfe6b5360a5"
+        },
+        {
+          "source": "origins/stats/1985.npy",
+          "target": "stats/1985.npy",
+          "bytes": 1741952,
+          "sha256": "f51d799995988981bb98618e00dca755a4db4f7bf3a6e40d8a2c878cce381d6c"
+        },
+        {
+          "source": "origins/stats/1986.npy",
+          "target": "stats/1986.npy",
+          "bytes": 1741952,
+          "sha256": "e016c1a05a05aa49deabfd1dd8bc758be4142ecc9ffa6ecd3532fb894d015dd5"
+        },
+        {
+          "source": "origins/stats/1987.npy",
+          "target": "stats/1987.npy",
+          "bytes": 1741952,
+          "sha256": "773b485c1fe19654b6ed157330b873c69f17887d653c0a4ea82b8f2ba7b0973f"
+        },
+        {
+          "source": "origins/stats/1988.npy",
+          "target": "stats/1988.npy",
+          "bytes": 1741952,
+          "sha256": "faa9e212abfb38ea6682707f3cd4c471058c451d777e91c572399eb139217519"
+        },
+        {
+          "source": "origins/stats/1989.npy",
+          "target": "stats/1989.npy",
+          "bytes": 1741952,
+          "sha256": "7254557e7db3be2179eeb050055bf3b59c30173f00ecfadc584f050d8e32db1a"
+        },
+        {
+          "source": "origins/stats/1990.npy",
+          "target": "stats/1990.npy",
+          "bytes": 1741952,
+          "sha256": "2241c0d70ac1f611b90328a0b26b6e13b747dae9a1e62f89fc1739624608d8e8"
+        },
+        {
+          "source": "origins/stats/1991.npy",
+          "target": "stats/1991.npy",
+          "bytes": 1741952,
+          "sha256": "f85a6ef882543c39fa1486a0908e21b721efddd1b8a63e45471f51b87f6ade6c"
+        },
+        {
+          "source": "origins/stats/1992.npy",
+          "target": "stats/1992.npy",
+          "bytes": 1741952,
+          "sha256": "06e4e48fb6dbe1bb7e1f761f505a2c026053d9272755b89f1d41d9525e9cfd97"
+        },
+        {
+          "source": "origins/stats/1993.npy",
+          "target": "stats/1993.npy",
+          "bytes": 1741952,
+          "sha256": "2e2f43a0e7f80991e8ea68a04ee24fb5d5ba53a3d994d3a4f8537a100bd77db0"
+        },
+        {
+          "source": "origins/stats/1994.npy",
+          "target": "stats/1994.npy",
+          "bytes": 1741952,
+          "sha256": "6b915b9073decfe4c4feb95fe477e758db76767e345bdbc888e9e0bbbb53fcb7"
+        },
+        {
+          "source": "origins/stats/1995.npy",
+          "target": "stats/1995.npy",
+          "bytes": 1741952,
+          "sha256": "00177070f7e4d56a69614e1ab2e120e5bbc60e1df90b35fc4817e267115dc21e"
+        },
+        {
+          "source": "origins/stats/1996.npy",
+          "target": "stats/1996.npy",
+          "bytes": 1741952,
+          "sha256": "37a6a30154008bd3d0ee03fb5f2401d430eff61e824264fceb276525a28d6162"
+        },
+        {
+          "source": "origins/stats/1997.npy",
+          "target": "stats/1997.npy",
+          "bytes": 1741952,
+          "sha256": "e3fcf6451939e5fa1cd34f68a7951888da10a311db135536a028530970ffa57e"
+        },
+        {
+          "source": "origins/stats/1998.npy",
+          "target": "stats/1998.npy",
+          "bytes": 1741952,
+          "sha256": "bbbdf31782427e26166c21f12a3fcb1c2ff0322da0adcabca8e64722ff4503c1"
+        },
+        {
+          "source": "origins/stats/1999.npy",
+          "target": "stats/1999.npy",
+          "bytes": 1741952,
+          "sha256": "b792f3efc20dc214808875574e84f2cca3eb64d2e9f564a2d304b6f0bfd93fb2"
+        },
+        {
+          "source": "origins/stats/2000.npy",
+          "target": "stats/2000.npy",
+          "bytes": 1741952,
+          "sha256": "b9e7cd3dd5b5ba51bfd07ba7d1f760177faff09b996b3620374bd0ae5280d8a0"
+        },
+        {
+          "source": "origins/stats/2001.npy",
+          "target": "stats/2001.npy",
+          "bytes": 1741952,
+          "sha256": "a6d00d4aca3a178899a170b13fec01b9f596062bbd8d3879bc167fdf82cfac94"
+        },
+        {
+          "source": "origins/stats/2002.npy",
+          "target": "stats/2002.npy",
+          "bytes": 1741952,
+          "sha256": "7bd8621a85013bd95d39e88d95b7c6190f58fc512c4c24b5cd562e3c1698aa64"
+        },
+        {
+          "source": "origins/stats/2003.npy",
+          "target": "stats/2003.npy",
+          "bytes": 1741952,
+          "sha256": "e9e60469cbe7eee82035697433902a3c99c5c5d37522bb725ac2451e150651bb"
+        },
+        {
+          "source": "origins/stats/2004.npy",
+          "target": "stats/2004.npy",
+          "bytes": 1741952,
+          "sha256": "54ed0ea3c4762d1841f5ba7bf056c41778085ab2733eac654e0704a1a6495373"
+        },
+        {
+          "source": "origins/stats/2005.npy",
+          "target": "stats/2005.npy",
+          "bytes": 1741952,
+          "sha256": "aba937619231a536214d16fb6cd1496d8b1b4e2b7aae0a3e30e292fb59b691a0"
+        },
+        {
+          "source": "origins/stats/2006.npy",
+          "target": "stats/2006.npy",
+          "bytes": 1741952,
+          "sha256": "708ab2d3adc2dfccb3dc346824c5b8020cf9540863992139b99cef8261511745"
+        },
+        {
+          "source": "origins/stats/2007.npy",
+          "target": "stats/2007.npy",
+          "bytes": 1741952,
+          "sha256": "690921c725cef22250ba7787252558c03f3605209a2053569a0aa42b0627a23a"
+        },
+        {
+          "source": "origins/stats/2008.npy",
+          "target": "stats/2008.npy",
+          "bytes": 1741952,
+          "sha256": "0104e0b102592db6332328ecd0485e39488279c482d5f96f78fbd0e010690dea"
+        },
+        {
+          "source": "origins/stats/2009.npy",
+          "target": "stats/2009.npy",
+          "bytes": 1741952,
+          "sha256": "46656294330dfb3584ff9bb63ca6ccb4feb15fc81b470de046b21d40dd3ea106"
+        },
+        {
+          "source": "origins/stats/2010.npy",
+          "target": "stats/2010.npy",
+          "bytes": 1741952,
+          "sha256": "7d673b39a7a960385d1e8e829b33b242bbbba4d3efe1ed088a9040250ad67a0f"
+        },
+        {
+          "source": "origins/stats/2011.npy",
+          "target": "stats/2011.npy",
+          "bytes": 1741952,
+          "sha256": "a5dafb2a5e3f1ff046b083a5cb7bfb7abd494d3a686ef3c922037a7d47fb85bd"
+        },
+        {
+          "source": "origins/stats/2012.npy",
+          "target": "stats/2012.npy",
+          "bytes": 1741952,
+          "sha256": "aef1871cab475afcc5c1e265d2c1c2c52cfaaa4180118e64a3501d8890225380"
+        },
+        {
+          "source": "origins/stats/2013.npy",
+          "target": "stats/2013.npy",
+          "bytes": 1741952,
+          "sha256": "a46ee2eccb58124bf884de21440c5e73b367f40d2a662d12d37c18986897cbb1"
+        },
+        {
+          "source": "origins/stats/2014.npy",
+          "target": "stats/2014.npy",
+          "bytes": 1741952,
+          "sha256": "965a12fa7cf15625aa015a5ebee66563231214099b8a898677334af16ac1041d"
+        },
+        {
+          "source": "origins/stats/2015.npy",
+          "target": "stats/2015.npy",
+          "bytes": 1741952,
+          "sha256": "abddbcc91c323d6f583379e0af7bbbba0cd7d0fc494ff57e38e0d0406045f2e9"
+        },
+        {
+          "source": "origins/stats/2016.npy",
+          "target": "stats/2016.npy",
+          "bytes": 1741952,
+          "sha256": "16f82708c40382379b9a86db162b4224e94ce1a2c3412a87888399fd98bee506"
+        },
+        {
+          "source": "origins/stats/2017.npy",
+          "target": "stats/2017.npy",
+          "bytes": 1741952,
+          "sha256": "6606cddc2d5c34f793312077e04f70c2cfbdf4c7ebf5e997039f7465edae048b"
+        },
+        {
+          "source": "origins/stats/2018.npy",
+          "target": "stats/2018.npy",
+          "bytes": 1741952,
+          "sha256": "fd25d65b10fb3db6eb65a9923c92b3ff630a7d6a0fa56885bc8a45bb21cace8b"
+        },
+        {
+          "source": "origins/stats/2019.npy",
+          "target": "stats/2019.npy",
+          "bytes": 1741952,
+          "sha256": "bca97f9108342d78aaef4e72bca5e51f8591e445fc3fb7e73bbb55af49d70e72"
+        },
+        {
+          "source": "origins/stats/2020.npy",
+          "target": "stats/2020.npy",
+          "bytes": 1741952,
+          "sha256": "83a0f50b7406b9fa9f258b7de797b3aeb4e51383bae8f7684318e621faee6f74"
+        },
+        {
+          "source": "origins/stats/2021.npy",
+          "target": "stats/2021.npy",
+          "bytes": 1741952,
+          "sha256": "498558da019ab8f00440101723841c79bfec51c4a3f82e67351954fb0eb88dd6"
+        },
+        {
+          "source": "origins/stats/2022.npy",
+          "target": "stats/2022.npy",
+          "bytes": 1741952,
+          "sha256": "95505ce92f2aa04e9f6d798ee474d7bf7b8d82243121a9274a7c5c1d30350685"
+        },
+        {
+          "source": "origins/stats/2023.npy",
+          "target": "stats/2023.npy",
+          "bytes": 1741952,
+          "sha256": "0050d78e2d9a9282ad2fe72893475e451b8d9a53582a170ce11eb74e1dc43ccf"
+        },
+        {
+          "source": "origins/stats/2024.npy",
+          "target": "stats/2024.npy",
+          "bytes": 1741952,
+          "sha256": "ea09c4ffc27ed183e5cf978b30d70a64d5cf6fe161dcfd7d0444c9acece52298"
+        },
+        {
+          "source": "origins/stats/2025.npy",
+          "target": "stats/2025.npy",
+          "bytes": 1741952,
+          "sha256": "130b748258454259c674b5df91674debb58851af0a4281ece34ffab08baae2fb"
+        },
+        {
+          "source": "origins/mix/1960.npy",
+          "target": "mix/1960.npy",
+          "bytes": 9344,
+          "sha256": "8ff3441539938cdb726ce0fc7709720e41ba3a0540ce64bb9e2e6f008973e5db"
+        },
+        {
+          "source": "origins/mix/1961.npy",
+          "target": "mix/1961.npy",
+          "bytes": 110720,
+          "sha256": "4825b35abf69d383412f378642bd55af8cc8e647b848793b178b2b9676fe8769"
+        },
+        {
+          "source": "origins/mix/1962.npy",
+          "target": "mix/1962.npy",
+          "bytes": 110720,
+          "sha256": "6f47f08717404317ad08e7e50ab9c41be34b82942e93dbf723f5bd1d93ea8f2a"
+        },
+        {
+          "source": "origins/mix/1963.npy",
+          "target": "mix/1963.npy",
+          "bytes": 110720,
+          "sha256": "0da71bdfc6f87732dd117638236c678710a30d28457b881fdc52f1a73d2b5739"
+        },
+        {
+          "source": "origins/mix/1964.npy",
+          "target": "mix/1964.npy",
+          "bytes": 110720,
+          "sha256": "41e3401cfa60a4c29b38f52712056d1af9660e3af668628940b86165452d5576"
+        },
+        {
+          "source": "origins/mix/1965.npy",
+          "target": "mix/1965.npy",
+          "bytes": 110720,
+          "sha256": "4dded42599c82ce7d7e6abec55fa5dd1e354c1edc123328eccfc7973d6aa71f7"
+        },
+        {
+          "source": "origins/mix/1966.npy",
+          "target": "mix/1966.npy",
+          "bytes": 110720,
+          "sha256": "a355a2dbed21aa686d0aacf515b01717df9875f9cc26c32ad4badf1350f4647c"
+        },
+        {
+          "source": "origins/mix/1967.npy",
+          "target": "mix/1967.npy",
+          "bytes": 110720,
+          "sha256": "c4298ac1eb790b1ae52333d49035836c8b957c28d8550a54843805a12da025a7"
+        },
+        {
+          "source": "origins/mix/1968.npy",
+          "target": "mix/1968.npy",
+          "bytes": 110720,
+          "sha256": "58feb96df52db0b9b5c5882a7afdd75582ff75c2c97b3f8b0f8e2472ab006518"
+        },
+        {
+          "source": "origins/mix/1969.npy",
+          "target": "mix/1969.npy",
+          "bytes": 110720,
+          "sha256": "5cb2c330abd250fa6761b85bccd70f8ffbdc67d689d7b164c01f8d44b48fdbd6"
+        },
+        {
+          "source": "origins/mix/1970.npy",
+          "target": "mix/1970.npy",
+          "bytes": 110720,
+          "sha256": "cfeed539050d74db826ff549bd53a9c7d2d3c8bed75cb555aafbb39304e45abb"
+        },
+        {
+          "source": "origins/mix/1971.npy",
+          "target": "mix/1971.npy",
+          "bytes": 110720,
+          "sha256": "f8c4db0930c88ee916f5f01c772fc1e35db021b223ea373e2b9288c0c3a3cb60"
+        },
+        {
+          "source": "origins/mix/1972.npy",
+          "target": "mix/1972.npy",
+          "bytes": 110720,
+          "sha256": "fd2a918a3fb439af5c843492c858ef2c4c767c4d0b930936c999a9af2b23c5f6"
+        },
+        {
+          "source": "origins/mix/1973.npy",
+          "target": "mix/1973.npy",
+          "bytes": 110720,
+          "sha256": "ca4495d59f1ad72312158498dd27dfdf03c79280307744780bb0cbf7e07c587b"
+        },
+        {
+          "source": "origins/mix/1974.npy",
+          "target": "mix/1974.npy",
+          "bytes": 110720,
+          "sha256": "748ee5fe33c40c26d16f6e73d7e40ab112e568c6d5f6ea944e9d485263342cc2"
+        },
+        {
+          "source": "origins/mix/1975.npy",
+          "target": "mix/1975.npy",
+          "bytes": 110720,
+          "sha256": "df485aae98aed17dcb5f64d22aee1fc42173d84f1ec412c1846fcdd5e98354f9"
+        },
+        {
+          "source": "origins/mix/1976.npy",
+          "target": "mix/1976.npy",
+          "bytes": 110720,
+          "sha256": "009d3e493bf58a909c2ef304f9ebfd66d49c3c3ac126c40b9c48b663d1353053"
+        },
+        {
+          "source": "origins/mix/1977.npy",
+          "target": "mix/1977.npy",
+          "bytes": 110720,
+          "sha256": "9d90815f2b80574d300f126adadb5354d17a19d17349647032ee3fba562d259c"
+        },
+        {
+          "source": "origins/mix/1978.npy",
+          "target": "mix/1978.npy",
+          "bytes": 110720,
+          "sha256": "678e1bbf577fc2168b8f9b99e49b0fba938ebe32346f282e5906687ca510e194"
+        },
+        {
+          "source": "origins/mix/1979.npy",
+          "target": "mix/1979.npy",
+          "bytes": 110720,
+          "sha256": "63306d0782a49d221adac5f5a97f066a8cdbb5367342fff076d9759050c4d88d"
+        },
+        {
+          "source": "origins/mix/1980.npy",
+          "target": "mix/1980.npy",
+          "bytes": 110720,
+          "sha256": "316389fad89d52fa4449f4905f30c28bf90074087ce1b245b96133ed77b590e1"
+        },
+        {
+          "source": "origins/mix/1981.npy",
+          "target": "mix/1981.npy",
+          "bytes": 110720,
+          "sha256": "cd4ee3f55ee1e1e69ec9011b2afb5a30ce3a75074ee48d6ed5c377e390b246f8"
+        },
+        {
+          "source": "origins/mix/1982.npy",
+          "target": "mix/1982.npy",
+          "bytes": 110720,
+          "sha256": "c1817e65562db2a6fed21a2e57633576867c2485b98bdf6d134f93e66c886d47"
+        },
+        {
+          "source": "origins/mix/1983.npy",
+          "target": "mix/1983.npy",
+          "bytes": 110720,
+          "sha256": "cdbce2363d3a3a7b014d2e99ba9aa28e5b349480ecb510fb0a350fcc481b4337"
+        },
+        {
+          "source": "origins/mix/1984.npy",
+          "target": "mix/1984.npy",
+          "bytes": 110720,
+          "sha256": "170aea45858d9eb4448514dcc1b6e50d1b832c7a8a7070c0a871769f1fec4e53"
+        },
+        {
+          "source": "origins/mix/1985.npy",
+          "target": "mix/1985.npy",
+          "bytes": 110720,
+          "sha256": "b45202937e9f8e77e39f33f37316aa46e2b66ec28892286913f5d0c138b89a0d"
+        },
+        {
+          "source": "origins/mix/1986.npy",
+          "target": "mix/1986.npy",
+          "bytes": 110720,
+          "sha256": "3a51dc41f642d4659734e7170a9219eaa73b7805f522ab93b97406c3723ea044"
+        },
+        {
+          "source": "origins/mix/1987.npy",
+          "target": "mix/1987.npy",
+          "bytes": 110720,
+          "sha256": "fe5d896409c59373eaab6e1a50ae247fc0e78c7cecb87dc699c08d2e48f6f162"
+        },
+        {
+          "source": "origins/mix/1988.npy",
+          "target": "mix/1988.npy",
+          "bytes": 110720,
+          "sha256": "c0558e753a36322eaead9b918282d225bb810e10b469c285212d65195fef2d12"
+        },
+        {
+          "source": "origins/mix/1989.npy",
+          "target": "mix/1989.npy",
+          "bytes": 110720,
+          "sha256": "1215de38d6c5777429b23e8e057dd698505420aa3583153ebff1e601d56ae703"
+        },
+        {
+          "source": "origins/mix/1990.npy",
+          "target": "mix/1990.npy",
+          "bytes": 110720,
+          "sha256": "41840c11d9e9c363de6508380b57b38c489d96c8147815131b3472718f7b00ae"
+        },
+        {
+          "source": "origins/mix/1991.npy",
+          "target": "mix/1991.npy",
+          "bytes": 110720,
+          "sha256": "5bf7a98e800e29938724e55b98e91727c6ff10f615ed803f873f60369a8da6f2"
+        },
+        {
+          "source": "origins/mix/1992.npy",
+          "target": "mix/1992.npy",
+          "bytes": 110720,
+          "sha256": "698de52627ae050abb64270b2ad42f408cd7491ea29f2bba766b0b8229e15ad6"
+        },
+        {
+          "source": "origins/mix/1993.npy",
+          "target": "mix/1993.npy",
+          "bytes": 110720,
+          "sha256": "1313c3059ed1af390e0e822ec33100369d698119788a8bdca54498cda2c4cced"
+        },
+        {
+          "source": "origins/mix/1994.npy",
+          "target": "mix/1994.npy",
+          "bytes": 110720,
+          "sha256": "d0a4882974d820b82fb6fd1b2d2f54fea80ca6eb15fe5cdc88316f961f71f107"
+        },
+        {
+          "source": "origins/mix/1995.npy",
+          "target": "mix/1995.npy",
+          "bytes": 110720,
+          "sha256": "7b96bbcda2003bab9821c99b7ed1d165b80138d6dcd1553d64ff65f98022ac9e"
+        },
+        {
+          "source": "origins/mix/1996.npy",
+          "target": "mix/1996.npy",
+          "bytes": 110720,
+          "sha256": "90ed2a9b3b948bffa91e0d27ba464989685585db4d66efeede55250079730cb0"
+        },
+        {
+          "source": "origins/mix/1997.npy",
+          "target": "mix/1997.npy",
+          "bytes": 110720,
+          "sha256": "0a1ae9ae49103dc3b5639e6bd8e0cb95a7c4ff2975f2205a26ec772b6ce8425b"
+        },
+        {
+          "source": "origins/mix/1998.npy",
+          "target": "mix/1998.npy",
+          "bytes": 110720,
+          "sha256": "bcc2baff7c533274ece9bc246740cf2598de3cb723132f0a81585991787e2dad"
+        },
+        {
+          "source": "origins/mix/1999.npy",
+          "target": "mix/1999.npy",
+          "bytes": 110720,
+          "sha256": "dba8405dd751750b70b90992236be530736ebf681c40721d88d7ee34973a0cbb"
+        },
+        {
+          "source": "origins/mix/2000.npy",
+          "target": "mix/2000.npy",
+          "bytes": 110720,
+          "sha256": "fae6775349b3f5b8b49a54051355aeccf74a3f5566fe653b988168bccde9cbbb"
+        },
+        {
+          "source": "origins/mix/2001.npy",
+          "target": "mix/2001.npy",
+          "bytes": 110720,
+          "sha256": "ebe27945b2371f600ff84a208543fa33e616b44c45e371bd591fa3ec8f178237"
+        },
+        {
+          "source": "origins/mix/2002.npy",
+          "target": "mix/2002.npy",
+          "bytes": 110720,
+          "sha256": "a86416d0819e3f842c44a49d7569628a122d6f6b88f70dfb1de1faae1c169f88"
+        },
+        {
+          "source": "origins/mix/2003.npy",
+          "target": "mix/2003.npy",
+          "bytes": 110720,
+          "sha256": "1456a13d0e60c8b0b86d29fdee6325032d628e7debe2e2e7609c5663b63f7a9c"
+        },
+        {
+          "source": "origins/mix/2004.npy",
+          "target": "mix/2004.npy",
+          "bytes": 110720,
+          "sha256": "eee71726b3ebe7afd2e3c8ccc0460ca35f6fca283c2053e93d773592ef49d234"
+        },
+        {
+          "source": "origins/mix/2005.npy",
+          "target": "mix/2005.npy",
+          "bytes": 110720,
+          "sha256": "680cb0fb8b51b15fc84d2bf1a927a3fdb647cd03634b20fd45dcd277025349f8"
+        },
+        {
+          "source": "origins/mix/2006.npy",
+          "target": "mix/2006.npy",
+          "bytes": 110720,
+          "sha256": "db8ca25f1c3f21debdcbf85249540ab584bbe79a5f7b8f29215b9455aa782301"
+        },
+        {
+          "source": "origins/mix/2007.npy",
+          "target": "mix/2007.npy",
+          "bytes": 110720,
+          "sha256": "8bff36270bdd943afd740d8c2657fca2572361cc3eacb49226d3bd056b542c5e"
+        },
+        {
+          "source": "origins/mix/2008.npy",
+          "target": "mix/2008.npy",
+          "bytes": 110720,
+          "sha256": "36cdfa73a74e87d56c1edc893a74aa57f2ab3f499e70e0d6fbc88f1a74f5a6a1"
+        },
+        {
+          "source": "origins/mix/2009.npy",
+          "target": "mix/2009.npy",
+          "bytes": 110720,
+          "sha256": "b27c09cd8a74d91925ee566702d156b6a0862c4af66f9569fecebe14da994b2b"
+        },
+        {
+          "source": "origins/mix/2010.npy",
+          "target": "mix/2010.npy",
+          "bytes": 110720,
+          "sha256": "d0ff88159cab574c9d23fb0342055bc5f3b256737cbea702c87adf3454ff5592"
+        },
+        {
+          "source": "origins/mix/2011.npy",
+          "target": "mix/2011.npy",
+          "bytes": 110720,
+          "sha256": "fd6a5cd81caa78e112e0a562e1dab4a50e787cf22b6feef8592d68084c261041"
+        },
+        {
+          "source": "origins/mix/2012.npy",
+          "target": "mix/2012.npy",
+          "bytes": 110720,
+          "sha256": "0fe8a2af98924ad954af93516597548f238be8c0092bc5f0fbe0b6fbfe4b6193"
+        },
+        {
+          "source": "origins/mix/2013.npy",
+          "target": "mix/2013.npy",
+          "bytes": 110720,
+          "sha256": "4f8d0a9adf422b0ab018d256f17e853aa68b8496243024d4ee076039b480643c"
+        },
+        {
+          "source": "origins/mix/2014.npy",
+          "target": "mix/2014.npy",
+          "bytes": 110720,
+          "sha256": "9856fcd3b7a7f1884e645873b2f2a1dcee51e3b4ee6d4151418c7e297d950487"
+        },
+        {
+          "source": "origins/mix/2015.npy",
+          "target": "mix/2015.npy",
+          "bytes": 110720,
+          "sha256": "c5f988706e67372db8e5428bed4909f00f4c309aa0f6ec12aaf27656608f0303"
+        },
+        {
+          "source": "origins/mix/2016.npy",
+          "target": "mix/2016.npy",
+          "bytes": 110720,
+          "sha256": "50194f8670594c4c634bfb8234fee6f26271cfb39526073457b3a29b5494fdaa"
+        },
+        {
+          "source": "origins/mix/2017.npy",
+          "target": "mix/2017.npy",
+          "bytes": 110720,
+          "sha256": "9a0f8fdd471de00f580b95eb37b781def0c04240904e2c589cc6b98140484290"
+        },
+        {
+          "source": "origins/mix/2018.npy",
+          "target": "mix/2018.npy",
+          "bytes": 110720,
+          "sha256": "2e27a0421c9781b9ad14688af5b03ad4802fe14d041f1a4691ba65cf5450a064"
+        },
+        {
+          "source": "origins/mix/2019.npy",
+          "target": "mix/2019.npy",
+          "bytes": 110720,
+          "sha256": "b2547d1ebc8a3c84a77ad119e601f23fe22d2bc13ac7620943070a9d60cd2e51"
+        },
+        {
+          "source": "origins/mix/2020.npy",
+          "target": "mix/2020.npy",
+          "bytes": 110720,
+          "sha256": "6050f9ffe67d9892b3a50c1852eb02e09d3c6fc7bec1c169a3cbccf50da8d66c"
+        },
+        {
+          "source": "origins/mix/2021.npy",
+          "target": "mix/2021.npy",
+          "bytes": 110720,
+          "sha256": "26a03c772f36a09a0fa781baf80a802f0ca7a1db804de1ac2933cd428a780da5"
+        },
+        {
+          "source": "origins/mix/2022.npy",
+          "target": "mix/2022.npy",
+          "bytes": 110720,
+          "sha256": "6543a20069c5892b3a059d69f1b4a5e1958814e3e496a33163a82fa075da3dbc"
+        },
+        {
+          "source": "origins/mix/2023.npy",
+          "target": "mix/2023.npy",
+          "bytes": 110720,
+          "sha256": "b847fbb01661aee4ad6bb7c25eae154094bd7bdefa9ebb4419b538dfe6162cf7"
+        },
+        {
+          "source": "origins/mix/2024.npy",
+          "target": "mix/2024.npy",
+          "bytes": 110720,
+          "sha256": "6df5944a439d1e3e848485a84e0d06544520d8efd8e9689c07125e0726286605"
+        },
+        {
+          "source": "origins/mix/2025.npy",
+          "target": "mix/2025.npy",
+          "bytes": 110720,
+          "sha256": "b061fd350f9f49572d3177c7db78a3fb5a0d74a52ca71e92aebd5c1b9a73977f"
+        }
+      ],
+      "commands": [
+        [
+          "analyze.py"
+        ],
+        [
+          "mixture.py"
+        ],
+        [
+          "fixed.py"
+        ],
+        [
+          "report.py"
+        ],
+        [
+          "explorer.py"
+        ],
+        [
+          "trend.py"
+        ],
+        [
+          "-c",
+          "from maps import *; render(np.load('density.npy'),np.full(4,8*sum(days[1:])))"
+        ]
+      ],
+      "expected": [
+        {
+          "source": "origins/regional_history.csv",
+          "target": "regional_history.csv",
+          "bytes": 7438961,
+          "sha256": "b30deee28483fe887304aef10c7241b078dc393ab0c04f2dcac2b268535cc5dc"
+        },
+        {
+          "source": "origins/station_breaks.csv",
+          "target": "station_breaks.csv",
+          "bytes": 858959,
+          "sha256": "eaeb90bc0d80a7d7837af12089703b12fd2d22d56d34469f6925fb8fa76ff423"
+        },
+        {
+          "source": "origins/search_tests.csv",
+          "target": "search_tests.csv",
+          "bytes": 23655,
+          "sha256": "8cb1a4eb58613260820bad360db1cca9d5bc709194b8d87304aadb27f879f2fe"
+        },
+        {
+          "source": "origins/mix.csv",
+          "target": "mix.csv",
+          "bytes": 25179,
+          "sha256": "cba55a866c864c9d1b066e6435dcce173ed59b80c75f1f480444b75854060e54"
+        },
+        {
+          "source": "origins/fixed_breaks.csv",
+          "target": "fixed_breaks.csv",
+          "bytes": 3457,
+          "sha256": "79201be3aa1993c548452295ea3a3294cc1f9453669ed92ebe865492420c19ec"
+        },
+        {
+          "source": "origins/trend_check.csv",
+          "target": "trend_check.csv",
+          "bytes": 62959,
+          "sha256": "4ec41ce98547bda9bad042c6ea9dd4dd0aa4c7ce54e376117be17bef3339e584"
+        },
+        {
+          "source": "origins/Origins.html",
+          "target": "Origins.html",
+          "bytes": 25487136,
+          "sha256": "8559400acf8bc513c2cd305330c187a2348e3458401de2b046db7d3ae75d70af"
+        },
+        {
+          "source": "origins/heat.png",
+          "target": "heat.png",
+          "bytes": 117312,
+          "sha256": "0b5a2acdcd486c1fb65089690843357e0734d7f535354e4f4c92e36cc3201909"
+        }
+      ]
+    }
+  }
+}

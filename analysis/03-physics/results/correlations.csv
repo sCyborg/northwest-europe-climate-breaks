@@ -1,0 +1,513 @@
+series,period,area,r_changes,median_station_r,physics_leads_1y,temperature_leads_1y
+AO,Annual,NL,0.544,0.537,-0.243,-0.156
+AO,Annual,outside NL,0.657,0.553,-0.279,-0.15
+AO,Winter,NL,0.462,0.461,-0.278,0.037
+AO,Winter,outside NL,0.453,0.388,-0.168,0.017
+AO,Spring,NL,0.513,0.502,-0.35,-0.129
+AO,Spring,outside NL,0.57,0.453,-0.279,-0.143
+AO,Summer,NL,0.313,0.289,-0.007,-0.3
+AO,Summer,outside NL,0.375,0.259,-0.12,-0.294
+AO,Autumn,NL,0.247,0.247,0.026,-0.322
+AO,Autumn,outside NL,0.387,0.249,-0.09,-0.352
+ERA5 MSLP Berlin,Annual,NL,0.078,0.069,-0.051,-0.185
+ERA5 MSLP Berlin,Annual,outside NL,0.157,0.138,-0.237,-0.047
+ERA5 MSLP Berlin,Winter,NL,-0.14,-0.14,-0.031,0.074
+ERA5 MSLP Berlin,Winter,outside NL,-0.11,-0.184,0.027,0.075
+ERA5 MSLP Berlin,Spring,NL,0.203,0.205,-0.149,-0.148
+ERA5 MSLP Berlin,Spring,outside NL,0.082,0.089,-0.173,0.028
+ERA5 MSLP Berlin,Summer,NL,0.413,0.383,-0.014,-0.235
+ERA5 MSLP Berlin,Summer,outside NL,0.358,0.232,-0.197,-0.139
+ERA5 MSLP Berlin,Autumn,NL,-0.058,-0.063,0.069,-0.105
+ERA5 MSLP Berlin,Autumn,outside NL,-0.032,-0.026,-0.03,-0.054
+ERA5 MSLP Central NL,Annual,NL,0.043,0.045,-0.058,-0.083
+ERA5 MSLP Central NL,Annual,outside NL,0.043,0.055,-0.158,0.068
+ERA5 MSLP Central NL,Winter,NL,-0.011,-0.01,-0.062,0.045
+ERA5 MSLP Central NL,Winter,outside NL,-0.01,-0.072,-0.003,0.031
+ERA5 MSLP Central NL,Spring,NL,0.122,0.123,-0.089,-0.074
+ERA5 MSLP Central NL,Spring,outside NL,0.001,0.032,-0.116,0.118
+ERA5 MSLP Central NL,Summer,NL,0.261,0.239,-0.006,-0.042
+ERA5 MSLP Central NL,Summer,outside NL,0.201,0.095,-0.15,0.015
+ERA5 MSLP Central NL,Autumn,NL,-0.159,-0.134,0.049,0.003
+ERA5 MSLP Central NL,Autumn,outside NL,-0.205,-0.163,0.023,0.057
+ERA5 MSLP Dublin,Annual,NL,-0.189,-0.188,0.007,0.121
+ERA5 MSLP Dublin,Annual,outside NL,-0.257,-0.199,-0.045,0.274
+ERA5 MSLP Dublin,Winter,NL,-0.159,-0.155,-0.002,0.107
+ERA5 MSLP Dublin,Winter,outside NL,-0.158,-0.205,0.015,0.083
+ERA5 MSLP Dublin,Spring,NL,-0.042,-0.06,-0.023,0.05
+ERA5 MSLP Dublin,Spring,outside NL,-0.166,-0.118,-0.065,0.264
+ERA5 MSLP Dublin,Summer,NL,0.22,0.23,-0.107,0.102
+ERA5 MSLP Dublin,Summer,outside NL,0.125,0.099,-0.18,0.128
+ERA5 MSLP Dublin,Autumn,NL,-0.375,-0.32,0.132,0.125
+ERA5 MSLP Dublin,Autumn,outside NL,-0.442,-0.364,0.159,0.161
+ERA5 MSLP Paris,Annual,NL,0.204,0.201,-0.159,-0.036
+ERA5 MSLP Paris,Annual,outside NL,0.174,0.169,-0.21,0.078
+ERA5 MSLP Paris,Winter,NL,0.273,0.276,-0.169,-0.029
+ERA5 MSLP Paris,Winter,outside NL,0.242,0.164,-0.107,-0.041
+ERA5 MSLP Paris,Spring,NL,0.137,0.116,-0.099,-0.072
+ERA5 MSLP Paris,Spring,outside NL,0.059,0.05,-0.144,0.084
+ERA5 MSLP Paris,Summer,NL,-0.031,-0.048,0.158,0.062
+ERA5 MSLP Paris,Summer,outside NL,-0.076,-0.091,0.036,0.108
+ERA5 MSLP Paris,Autumn,NL,-0.116,-0.073,0.04,0.025
+ERA5 MSLP Paris,Autumn,outside NL,-0.17,-0.15,0.016,0.076
+ERA5 MSLP Stockholm,Annual,NL,-0.313,-0.315,0.166,-0.115
+ERA5 MSLP Stockholm,Annual,outside NL,-0.289,-0.233,0.053,-0.024
+ERA5 MSLP Stockholm,Winter,NL,-0.662,-0.663,0.269,0.184
+ERA5 MSLP Stockholm,Winter,outside NL,-0.648,-0.541,0.254,0.228
+ERA5 MSLP Stockholm,Spring,NL,0.037,0.036,0.006,-0.203
+ERA5 MSLP Stockholm,Spring,outside NL,-0.158,-0.063,0.053,-0.051
+ERA5 MSLP Stockholm,Summer,NL,0.659,0.643,-0.16,-0.433
+ERA5 MSLP Stockholm,Summer,outside NL,0.633,0.428,-0.27,-0.396
+ERA5 MSLP Stockholm,Autumn,NL,-0.18,-0.208,0.111,0.066
+ERA5 MSLP Stockholm,Autumn,outside NL,-0.184,-0.112,0.097,0.076
+ERA5 Soil Berlin,Annual,NL,-0.233,-0.222,0.093,0.159
+ERA5 Soil Berlin,Annual,outside NL,-0.261,-0.227,0.094,0.068
+ERA5 Soil Berlin,Winter,NL,0.458,0.456,-0.249,-0.106
+ERA5 Soil Berlin,Winter,outside NL,0.345,0.295,-0.237,-0.084
+ERA5 Soil Berlin,Spring,NL,-0.429,-0.426,0.335,0.138
+ERA5 Soil Berlin,Spring,outside NL,-0.266,-0.274,0.097,0.057
+ERA5 Soil Berlin,Summer,NL,-0.687,-0.657,0.333,0.393
+ERA5 Soil Berlin,Summer,outside NL,-0.643,-0.405,0.508,0.183
+ERA5 Soil Berlin,Autumn,NL,-0.311,-0.277,0.236,0.182
+ERA5 Soil Berlin,Autumn,outside NL,-0.348,-0.288,0.278,0.133
+ERA5 Soil Central NL,Annual,NL,-0.19,-0.174,0.164,0.198
+ERA5 Soil Central NL,Annual,outside NL,-0.111,-0.114,0.127,0.032
+ERA5 Soil Central NL,Winter,NL,0.458,0.464,-0.143,-0.095
+ERA5 Soil Central NL,Winter,outside NL,0.41,0.404,-0.195,-0.098
+ERA5 Soil Central NL,Spring,NL,-0.136,-0.134,0.052,0.108
+ERA5 Soil Central NL,Spring,outside NL,0.053,0.017,-0.063,-0.091
+ERA5 Soil Central NL,Summer,NL,-0.742,-0.725,0.431,0.198
+ERA5 Soil Central NL,Summer,outside NL,-0.514,-0.374,0.459,0.025
+ERA5 Soil Central NL,Autumn,NL,-0.238,-0.22,0.16,0.198
+ERA5 Soil Central NL,Autumn,outside NL,-0.233,-0.198,0.226,0.148
+ERA5 Soil Dublin,Annual,NL,-0.146,-0.147,0.233,-0.055
+ERA5 Soil Dublin,Annual,outside NL,-0.186,-0.11,0.305,-0.086
+ERA5 Soil Dublin,Winter,NL,0.061,0.058,0.044,0.093
+ERA5 Soil Dublin,Winter,outside NL,0.034,0.07,0.051,0.136
+ERA5 Soil Dublin,Spring,NL,-0.064,-0.06,0.08,-0.031
+ERA5 Soil Dublin,Spring,outside NL,0.044,0.029,0.057,-0.233
+ERA5 Soil Dublin,Summer,NL,-0.306,-0.311,0.165,-0.067
+ERA5 Soil Dublin,Summer,outside NL,-0.238,-0.168,0.26,-0.094
+ERA5 Soil Dublin,Autumn,NL,0.057,0.041,-0.056,-0.029
+ERA5 Soil Dublin,Autumn,outside NL,0.014,0.062,-0.004,0.072
+ERA5 Soil Paris,Annual,NL,-0.143,-0.134,0.171,0.059
+ERA5 Soil Paris,Annual,outside NL,-0.018,-0.028,0.06,-0.105
+ERA5 Soil Paris,Winter,NL,0.105,0.11,0.127,-0.048
+ERA5 Soil Paris,Winter,outside NL,0.078,0.119,0.133,-0.074
+ERA5 Soil Paris,Spring,NL,-0.159,-0.157,-0.006,0.172
+ERA5 Soil Paris,Spring,outside NL,0.009,-0.026,-0.019,-0.062
+ERA5 Soil Paris,Summer,NL,-0.37,-0.353,0.188,0.015
+ERA5 Soil Paris,Summer,outside NL,-0.141,-0.057,0.183,-0.146
+ERA5 Soil Paris,Autumn,NL,0.057,0.066,0.07,-0.076
+ERA5 Soil Paris,Autumn,outside NL,0.048,0.044,0.006,-0.047
+ERA5 Soil Stockholm,Annual,NL,-0.229,-0.221,-0.146,0.334
+ERA5 Soil Stockholm,Annual,outside NL,-0.171,-0.152,-0.128,0.203
+ERA5 Soil Stockholm,Winter,NL,0.661,0.661,-0.282,-0.172
+ERA5 Soil Stockholm,Winter,outside NL,0.664,0.529,-0.327,-0.134
+ERA5 Soil Stockholm,Spring,NL,-0.225,-0.228,0.11,0.124
+ERA5 Soil Stockholm,Spring,outside NL,-0.078,-0.095,0.052,-0.025
+ERA5 Soil Stockholm,Summer,NL,-0.67,-0.66,0.222,0.445
+ERA5 Soil Stockholm,Summer,outside NL,-0.549,-0.383,0.26,0.304
+ERA5 Soil Stockholm,Autumn,NL,-0.146,-0.127,-0.025,0.147
+ERA5 Soil Stockholm,Autumn,outside NL,-0.017,-0.059,-0.086,0.104
+ERA5 Solar Berlin,Annual,NL,0.337,0.324,-0.184,-0.223
+ERA5 Solar Berlin,Annual,outside NL,0.339,0.316,-0.159,-0.135
+ERA5 Solar Berlin,Winter,NL,-0.422,-0.427,-0.045,0.049
+ERA5 Solar Berlin,Winter,outside NL,-0.422,-0.34,-0.022,0.041
+ERA5 Solar Berlin,Spring,NL,0.405,0.413,-0.367,-0.125
+ERA5 Solar Berlin,Spring,outside NL,0.245,0.228,-0.13,-0.089
+ERA5 Solar Berlin,Summer,NL,0.819,0.791,-0.285,-0.465
+ERA5 Solar Berlin,Summer,outside NL,0.756,0.495,-0.424,-0.31
+ERA5 Solar Berlin,Autumn,NL,0.386,0.37,-0.294,-0.236
+ERA5 Solar Berlin,Autumn,outside NL,0.508,0.361,-0.323,-0.333
+ERA5 Solar Central NL,Annual,NL,0.257,0.247,-0.209,-0.115
+ERA5 Solar Central NL,Annual,outside NL,0.171,0.162,-0.144,0.037
+ERA5 Solar Central NL,Winter,NL,-0.565,-0.558,0.112,0.363
+ERA5 Solar Central NL,Winter,outside NL,-0.483,-0.422,0.06,0.291
+ERA5 Solar Central NL,Spring,NL,0.285,0.29,-0.242,-0.108
+ERA5 Solar Central NL,Spring,outside NL,0.101,0.121,-0.071,0.064
+ERA5 Solar Central NL,Summer,NL,0.789,0.768,-0.368,-0.306
+ERA5 Solar Central NL,Summer,outside NL,0.549,0.411,-0.405,-0.103
+ERA5 Solar Central NL,Autumn,NL,0.214,0.204,-0.199,-0.183
+ERA5 Solar Central NL,Autumn,outside NL,0.28,0.226,-0.253,-0.252
+ERA5 Solar Dublin,Annual,NL,0.031,0.039,-0.154,0.147
+ERA5 Solar Dublin,Annual,outside NL,0.117,0.041,-0.271,0.122
+ERA5 Solar Dublin,Winter,NL,-0.129,-0.128,0.038,0.035
+ERA5 Solar Dublin,Winter,outside NL,-0.022,-0.03,-0.03,-0.049
+ERA5 Solar Dublin,Spring,NL,-0.144,-0.162,-0.075,0.289
+ERA5 Solar Dublin,Spring,outside NL,-0.091,-0.139,-0.136,0.32
+ERA5 Solar Dublin,Summer,NL,0.338,0.332,-0.207,0.14
+ERA5 Solar Dublin,Summer,outside NL,0.285,0.208,-0.317,0.13
+ERA5 Solar Dublin,Autumn,NL,0.079,0.071,-0.063,0.049
+ERA5 Solar Dublin,Autumn,outside NL,0.177,0.133,-0.069,-0.049
+ERA5 Solar Paris,Annual,NL,0.272,0.254,-0.181,-0.087
+ERA5 Solar Paris,Annual,outside NL,0.112,0.121,-0.04,0.113
+ERA5 Solar Paris,Winter,NL,-0.036,-0.033,-0.112,0.0
+ERA5 Solar Paris,Winter,outside NL,0.064,-0.006,-0.166,-0.083
+ERA5 Solar Paris,Spring,NL,0.268,0.269,-0.076,-0.127
+ERA5 Solar Paris,Spring,outside NL,0.13,0.138,-0.039,0.081
+ERA5 Solar Paris,Summer,NL,0.552,0.517,-0.256,-0.132
+ERA5 Solar Paris,Summer,outside NL,0.283,0.171,-0.287,0.09
+ERA5 Solar Paris,Autumn,NL,0.055,0.049,-0.144,0.021
+ERA5 Solar Paris,Autumn,outside NL,0.012,0.013,-0.007,-0.067
+ERA5 Solar Stockholm,Annual,NL,0.281,0.278,-0.024,-0.438
+ERA5 Solar Stockholm,Annual,outside NL,0.294,0.245,-0.079,-0.383
+ERA5 Solar Stockholm,Winter,NL,-0.192,-0.189,0.134,0.055
+ERA5 Solar Stockholm,Winter,outside NL,-0.182,-0.16,0.172,-0.004
+ERA5 Solar Stockholm,Spring,NL,0.223,0.226,-0.072,-0.124
+ERA5 Solar Stockholm,Spring,outside NL,0.144,0.16,-0.044,-0.112
+ERA5 Solar Stockholm,Summer,NL,0.654,0.663,-0.165,-0.519
+ERA5 Solar Stockholm,Summer,outside NL,0.523,0.365,-0.177,-0.402
+ERA5 Solar Stockholm,Autumn,NL,0.076,0.079,0.021,-0.141
+ERA5 Solar Stockholm,Autumn,outside NL,0.053,0.055,-0.023,-0.102
+ERA5 Sun Berlin,Annual,NL,0.417,0.402,-0.243,-0.22
+ERA5 Sun Berlin,Annual,outside NL,0.402,0.373,-0.186,-0.12
+ERA5 Sun Berlin,Winter,NL,0.18,0.171,-0.361,-0.139
+ERA5 Sun Berlin,Winter,outside NL,0.148,0.139,-0.266,-0.144
+ERA5 Sun Berlin,Spring,NL,0.439,0.444,-0.368,-0.123
+ERA5 Sun Berlin,Spring,outside NL,0.26,0.267,-0.108,-0.041
+ERA5 Sun Berlin,Summer,NL,0.742,0.717,-0.248,-0.429
+ERA5 Sun Berlin,Summer,outside NL,0.653,0.445,-0.343,-0.28
+ERA5 Sun Berlin,Autumn,NL,0.437,0.422,-0.288,-0.281
+ERA5 Sun Berlin,Autumn,outside NL,0.546,0.404,-0.308,-0.374
+ERA5 Sun Central NL,Annual,NL,0.339,0.326,-0.267,-0.104
+ERA5 Sun Central NL,Annual,outside NL,0.258,0.231,-0.182,0.015
+ERA5 Sun Central NL,Winter,NL,-0.319,-0.315,-0.011,0.353
+ERA5 Sun Central NL,Winter,outside NL,-0.212,-0.228,-0.068,0.247
+ERA5 Sun Central NL,Spring,NL,0.251,0.238,-0.188,-0.089
+ERA5 Sun Central NL,Spring,outside NL,0.097,0.116,-0.054,0.077
+ERA5 Sun Central NL,Summer,NL,0.76,0.738,-0.367,-0.327
+ERA5 Sun Central NL,Summer,outside NL,0.484,0.354,-0.374,-0.068
+ERA5 Sun Central NL,Autumn,NL,0.264,0.261,-0.268,-0.092
+ERA5 Sun Central NL,Autumn,outside NL,0.316,0.258,-0.287,-0.206
+ERA5 Sun Dublin,Annual,NL,0.023,0.023,-0.165,0.118
+ERA5 Sun Dublin,Annual,outside NL,0.033,0.0,-0.193,0.147
+ERA5 Sun Dublin,Winter,NL,-0.097,-0.095,0.072,0.04
+ERA5 Sun Dublin,Winter,outside NL,-0.016,-0.006,-0.001,-0.013
+ERA5 Sun Dublin,Spring,NL,-0.172,-0.188,-0.053,0.276
+ERA5 Sun Dublin,Spring,outside NL,-0.141,-0.175,-0.1,0.351
+ERA5 Sun Dublin,Summer,NL,0.236,0.224,-0.16,0.185
+ERA5 Sun Dublin,Summer,outside NL,0.218,0.163,-0.282,0.151
+ERA5 Sun Dublin,Autumn,NL,-0.045,-0.041,-0.048,0.112
+ERA5 Sun Dublin,Autumn,outside NL,-0.013,-0.017,-0.013,0.059
+ERA5 Sun Paris,Annual,NL,0.335,0.329,-0.231,-0.082
+ERA5 Sun Paris,Annual,outside NL,0.175,0.173,-0.053,0.103
+ERA5 Sun Paris,Winter,NL,0.169,0.171,-0.224,-0.026
+ERA5 Sun Paris,Winter,outside NL,0.256,0.174,-0.27,-0.096
+ERA5 Sun Paris,Spring,NL,0.289,0.279,-0.097,-0.154
+ERA5 Sun Paris,Spring,outside NL,0.193,0.192,-0.057,0.027
+ERA5 Sun Paris,Summer,NL,0.593,0.563,-0.283,-0.203
+ERA5 Sun Paris,Summer,outside NL,0.289,0.214,-0.275,0.041
+ERA5 Sun Paris,Autumn,NL,0.127,0.118,-0.155,0.009
+ERA5 Sun Paris,Autumn,outside NL,0.052,0.053,-0.005,-0.096
+ERA5 Sun Stockholm,Annual,NL,0.174,0.171,-0.042,-0.293
+ERA5 Sun Stockholm,Annual,outside NL,0.202,0.176,-0.122,-0.208
+ERA5 Sun Stockholm,Winter,NL,-0.005,-0.003,-0.0,-0.016
+ERA5 Sun Stockholm,Winter,outside NL,0.031,0.001,0.059,-0.101
+ERA5 Sun Stockholm,Spring,NL,0.154,0.155,-0.133,-0.02
+ERA5 Sun Stockholm,Spring,outside NL,0.115,0.116,-0.196,0.059
+ERA5 Sun Stockholm,Summer,NL,0.538,0.542,-0.091,-0.519
+ERA5 Sun Stockholm,Summer,outside NL,0.39,0.24,-0.069,-0.367
+ERA5 Sun Stockholm,Autumn,NL,-0.044,-0.041,0.17,-0.058
+ERA5 Sun Stockholm,Autumn,outside NL,-0.072,-0.049,0.117,-0.059
+ERA5 Wind Berlin,Annual,NL,0.336,0.336,-0.3,0.096
+ERA5 Wind Berlin,Annual,outside NL,0.278,0.239,-0.157,0.024
+ERA5 Wind Berlin,Winter,NL,0.622,0.626,-0.402,-0.106
+ERA5 Wind Berlin,Winter,outside NL,0.55,0.485,-0.334,-0.127
+ERA5 Wind Berlin,Spring,NL,0.254,0.257,-0.245,0.035
+ERA5 Wind Berlin,Spring,outside NL,0.292,0.221,-0.175,-0.057
+ERA5 Wind Berlin,Summer,NL,-0.513,-0.502,0.192,0.338
+ERA5 Wind Berlin,Summer,outside NL,-0.602,-0.397,0.268,0.391
+ERA5 Wind Berlin,Autumn,NL,0.11,0.139,-0.221,0.084
+ERA5 Wind Berlin,Autumn,outside NL,0.044,0.034,-0.172,0.074
+ERA5 Wind Central NL,Annual,NL,0.328,0.316,-0.255,0.067
+ERA5 Wind Central NL,Annual,outside NL,0.373,0.31,-0.186,-0.067
+ERA5 Wind Central NL,Winter,NL,0.729,0.721,-0.452,-0.147
+ERA5 Wind Central NL,Winter,outside NL,0.695,0.571,-0.428,-0.156
+ERA5 Wind Central NL,Spring,NL,-0.185,-0.187,0.181,0.186
+ERA5 Wind Central NL,Spring,outside NL,-0.037,-0.069,0.123,0.089
+ERA5 Wind Central NL,Summer,NL,-0.4,-0.394,0.099,0.196
+ERA5 Wind Central NL,Summer,outside NL,-0.4,-0.267,0.178,0.194
+ERA5 Wind Central NL,Autumn,NL,0.222,0.225,-0.143,-0.058
+ERA5 Wind Central NL,Autumn,outside NL,0.325,0.233,-0.224,-0.086
+ERA5 Wind Dublin,Annual,NL,0.287,0.282,-0.2,-0.095
+ERA5 Wind Dublin,Annual,outside NL,0.426,0.336,-0.216,-0.312
+ERA5 Wind Dublin,Winter,NL,0.495,0.496,-0.418,0.036
+ERA5 Wind Dublin,Winter,outside NL,0.501,0.424,-0.383,0.005
+ERA5 Wind Dublin,Spring,NL,0.033,0.023,0.041,-0.039
+ERA5 Wind Dublin,Spring,outside NL,0.152,0.095,-0.034,-0.151
+ERA5 Wind Dublin,Summer,NL,-0.295,-0.304,0.114,0.049
+ERA5 Wind Dublin,Summer,outside NL,-0.267,-0.189,0.152,0.03
+ERA5 Wind Dublin,Autumn,NL,0.23,0.222,-0.028,-0.152
+ERA5 Wind Dublin,Autumn,outside NL,0.39,0.265,-0.148,-0.257
+ERA5 Wind Paris,Annual,NL,0.029,0.034,-0.137,0.285
+ERA5 Wind Paris,Annual,outside NL,0.045,0.025,0.002,0.104
+ERA5 Wind Paris,Winter,NL,0.49,0.491,-0.313,-0.101
+ERA5 Wind Paris,Winter,outside NL,0.48,0.444,-0.353,-0.109
+ERA5 Wind Paris,Spring,NL,-0.371,-0.368,0.266,0.322
+ERA5 Wind Paris,Spring,outside NL,-0.235,-0.229,0.238,0.148
+ERA5 Wind Paris,Summer,NL,-0.324,-0.312,0.071,0.192
+ERA5 Wind Paris,Summer,outside NL,-0.335,-0.222,0.205,0.146
+ERA5 Wind Paris,Autumn,NL,-0.051,-0.047,0.058,0.029
+ERA5 Wind Paris,Autumn,outside NL,0.097,0.037,0.013,-0.071
+ERA5 Wind Stockholm,Annual,NL,0.437,0.433,-0.33,0.059
+ERA5 Wind Stockholm,Annual,outside NL,0.486,0.404,-0.27,-0.0
+ERA5 Wind Stockholm,Winter,NL,0.548,0.549,-0.312,-0.138
+ERA5 Wind Stockholm,Winter,outside NL,0.525,0.419,-0.222,-0.165
+ERA5 Wind Stockholm,Spring,NL,0.256,0.243,-0.167,-0.012
+ERA5 Wind Stockholm,Spring,outside NL,0.368,0.278,-0.203,-0.014
+ERA5 Wind Stockholm,Summer,NL,-0.074,-0.091,-0.114,0.277
+ERA5 Wind Stockholm,Summer,outside NL,0.023,0.079,-0.298,0.29
+ERA5 Wind Stockholm,Autumn,NL,0.06,0.053,0.115,0.046
+ERA5 Wind Stockholm,Autumn,outside NL,0.076,0.083,0.031,0.087
+KNMI Solar 260,Annual,NL,0.319,0.308,-0.244,-0.198
+KNMI Solar 260,Annual,outside NL,0.243,0.22,-0.147,-0.067
+KNMI Solar 260,Winter,NL,-0.482,-0.477,0.052,0.312
+KNMI Solar 260,Winter,outside NL,-0.436,-0.373,0.023,0.282
+KNMI Solar 260,Spring,NL,0.262,0.266,-0.17,-0.08
+KNMI Solar 260,Spring,outside NL,0.107,0.116,0.007,0.064
+KNMI Solar 260,Summer,NL,0.773,0.75,-0.323,-0.352
+KNMI Solar 260,Summer,outside NL,0.573,0.427,-0.401,-0.135
+KNMI Solar 260,Autumn,NL,0.113,0.098,-0.154,-0.124
+KNMI Solar 260,Autumn,outside NL,0.153,0.118,-0.179,-0.223
+KNMI Solar mean,Annual,NL,0.319,0.308,-0.244,-0.198
+KNMI Solar mean,Annual,outside NL,0.243,0.22,-0.147,-0.067
+KNMI Solar mean,Winter,NL,-0.482,-0.477,0.052,0.312
+KNMI Solar mean,Winter,outside NL,-0.436,-0.373,0.023,0.282
+KNMI Solar mean,Spring,NL,0.262,0.266,-0.17,-0.08
+KNMI Solar mean,Spring,outside NL,0.107,0.116,0.007,0.064
+KNMI Solar mean,Summer,NL,0.773,0.75,-0.323,-0.352
+KNMI Solar mean,Summer,outside NL,0.573,0.427,-0.401,-0.135
+KNMI Solar mean,Autumn,NL,0.113,0.098,-0.154,-0.124
+KNMI Solar mean,Autumn,outside NL,0.153,0.118,-0.179,-0.223
+KNMI Sun 235,Annual,NL,0.287,0.276,-0.184,-0.23
+KNMI Sun 235,Annual,outside NL,0.235,0.21,-0.153,-0.078
+KNMI Sun 235,Winter,NL,-0.304,-0.3,-0.015,0.219
+KNMI Sun 235,Winter,outside NL,-0.293,-0.264,-0.049,0.258
+KNMI Sun 235,Spring,NL,0.274,0.278,-0.206,-0.106
+KNMI Sun 235,Spring,outside NL,0.162,0.166,-0.127,0.056
+KNMI Sun 235,Summer,NL,0.815,0.802,-0.309,-0.382
+KNMI Sun 235,Summer,outside NL,0.572,0.395,-0.381,-0.106
+KNMI Sun 235,Autumn,NL,-0.012,-0.023,-0.059,-0.148
+KNMI Sun 235,Autumn,outside NL,0.055,0.061,-0.071,-0.277
+KNMI Sun 260,Annual,NL,0.33,0.315,-0.232,-0.197
+KNMI Sun 260,Annual,outside NL,0.266,0.244,-0.185,-0.05
+KNMI Sun 260,Winter,NL,-0.256,-0.254,-0.1,0.283
+KNMI Sun 260,Winter,outside NL,-0.235,-0.237,-0.116,0.304
+KNMI Sun 260,Spring,NL,0.264,0.263,-0.169,-0.11
+KNMI Sun 260,Spring,outside NL,0.115,0.126,-0.038,0.058
+KNMI Sun 260,Summer,NL,0.804,0.782,-0.363,-0.326
+KNMI Sun 260,Summer,outside NL,0.589,0.409,-0.426,-0.102
+KNMI Sun 260,Autumn,NL,0.078,0.064,-0.095,-0.147
+KNMI Sun 260,Autumn,outside NL,0.156,0.129,-0.169,-0.267
+KNMI Sun 280,Annual,NL,0.334,0.328,-0.194,-0.192
+KNMI Sun 280,Annual,outside NL,0.26,0.241,-0.13,-0.036
+KNMI Sun 280,Winter,NL,-0.315,-0.315,-0.044,0.195
+KNMI Sun 280,Winter,outside NL,-0.304,-0.27,-0.049,0.191
+KNMI Sun 280,Spring,NL,0.316,0.323,-0.216,-0.097
+KNMI Sun 280,Spring,outside NL,0.125,0.153,-0.085,0.074
+KNMI Sun 280,Summer,NL,0.843,0.824,-0.312,-0.395
+KNMI Sun 280,Summer,outside NL,0.657,0.431,-0.365,-0.209
+KNMI Sun 280,Autumn,NL,0.153,0.149,-0.13,-0.184
+KNMI Sun 280,Autumn,outside NL,0.262,0.205,-0.195,-0.327
+KNMI Sun 310,Autumn,NL,0.111,0.096,-0.178,-0.175
+KNMI Sun 310,Autumn,outside NL,0.142,0.127,-0.19,-0.285
+KNMI Sun 380,Annual,NL,0.368,0.349,-0.226,-0.214
+KNMI Sun 380,Annual,outside NL,0.298,0.278,-0.161,-0.066
+KNMI Sun 380,Winter,NL,0.051,0.048,-0.25,0.111
+KNMI Sun 380,Winter,outside NL,0.084,0.052,-0.219,0.117
+KNMI Sun 380,Spring,NL,0.363,0.355,-0.219,-0.153
+KNMI Sun 380,Spring,outside NL,0.242,0.223,-0.119,-0.017
+KNMI Sun 380,Summer,NL,0.748,0.711,-0.343,-0.311
+KNMI Sun 380,Summer,outside NL,0.543,0.374,-0.372,-0.116
+KNMI Sun 380,Autumn,NL,0.173,0.151,-0.192,-0.172
+KNMI Sun 380,Autumn,outside NL,0.201,0.172,-0.186,-0.231
+KNMI Sun mean,Annual,NL,0.342,0.329,-0.217,-0.216
+KNMI Sun mean,Annual,outside NL,0.274,0.253,-0.164,-0.06
+KNMI Sun mean,Winter,NL,-0.225,-0.224,-0.13,0.231
+KNMI Sun mean,Winter,outside NL,-0.201,-0.208,-0.135,0.25
+KNMI Sun mean,Spring,NL,0.314,0.314,-0.209,-0.121
+KNMI Sun mean,Spring,outside NL,0.166,0.171,-0.094,0.043
+KNMI Sun mean,Summer,NL,0.839,0.817,-0.346,-0.37
+KNMI Sun mean,Summer,outside NL,0.618,0.44,-0.402,-0.141
+KNMI Sun mean,Autumn,NL,0.107,0.092,-0.128,-0.172
+KNMI Sun mean,Autumn,outside NL,0.18,0.151,-0.166,-0.289
+NAO,Annual,NL,0.448,0.437,-0.24,-0.249
+NAO,Annual,outside NL,0.534,0.446,-0.23,-0.29
+NAO,Winter,NL,0.557,0.564,-0.229,0.036
+NAO,Winter,outside NL,0.561,0.484,-0.182,0.004
+NAO,Spring,NL,0.346,0.331,-0.148,-0.257
+NAO,Spring,outside NL,0.305,0.276,-0.071,-0.204
+NAO,Summer,NL,0.373,0.362,-0.062,-0.247
+NAO,Summer,outside NL,0.503,0.352,-0.217,-0.365
+NAO,Autumn,NL,0.149,0.142,-0.117,-0.195
+NAO,Autumn,outside NL,0.339,0.19,-0.159,-0.329
+Pressure gradient,Annual,NL,0.578,0.565,-0.305,-0.219
+Pressure gradient,Annual,outside NL,0.684,0.576,-0.324,-0.258
+Pressure gradient,Winter,NL,0.598,0.599,-0.247,0.05
+Pressure gradient,Winter,outside NL,0.585,0.493,-0.192,0.047
+Pressure gradient,Spring,NL,0.488,0.476,-0.249,-0.271
+Pressure gradient,Spring,outside NL,0.549,0.438,-0.175,-0.297
+Pressure gradient,Summer,NL,0.078,0.091,0.162,-0.227
+Pressure gradient,Summer,outside NL,0.317,0.211,-0.053,-0.388
+Pressure gradient,Autumn,NL,0.377,0.372,-0.109,-0.367
+Pressure gradient,Autumn,outside NL,0.589,0.404,-0.246,-0.462
+dswrf Europe,Annual,NL,0.177,0.167,-0.178,-0.056
+dswrf Europe,Annual,outside NL,0.129,0.125,-0.146,0.039
+dswrf Europe,Winter,NL,0.134,0.138,-0.084,-0.03
+dswrf Europe,Winter,outside NL,0.073,0.046,0.013,-0.018
+dswrf Europe,Spring,NL,0.199,0.203,-0.239,-0.165
+dswrf Europe,Spring,outside NL,0.052,0.078,-0.198,0.043
+dswrf Europe,Summer,NL,0.057,0.046,0.046,-0.072
+dswrf Europe,Summer,outside NL,-0.134,-0.095,0.035,0.092
+dswrf Europe,Autumn,NL,0.159,0.143,-0.091,-0.163
+dswrf Europe,Autumn,outside NL,0.158,0.152,0.003,-0.17
+dswrf NW Europe,Annual,NL,0.11,0.09,-0.098,-0.15
+dswrf NW Europe,Annual,outside NL,0.1,0.088,-0.122,-0.026
+dswrf NW Europe,Winter,NL,-0.538,-0.536,0.138,0.192
+dswrf NW Europe,Winter,outside NL,-0.5,-0.484,0.156,0.186
+dswrf NW Europe,Spring,NL,0.041,0.051,-0.003,-0.027
+dswrf NW Europe,Spring,outside NL,-0.113,-0.064,0.058,0.194
+dswrf NW Europe,Summer,NL,0.526,0.489,-0.219,-0.148
+dswrf NW Europe,Summer,outside NL,0.46,0.324,-0.366,-0.073
+dswrf NW Europe,Autumn,NL,0.026,0.009,-0.136,-0.083
+dswrf NW Europe,Autumn,outside NL,0.109,0.071,-0.148,-0.169
+slp Azores,Annual,NL,0.394,0.392,-0.347,0.032
+slp Azores,Annual,outside NL,0.469,0.378,-0.319,-0.031
+slp Azores,Winter,NL,0.38,0.386,-0.125,0.126
+slp Azores,Winter,outside NL,0.4,0.331,-0.134,0.077
+slp Azores,Spring,NL,0.387,0.376,-0.318,-0.121
+slp Azores,Spring,outside NL,0.486,0.372,-0.254,-0.229
+slp Azores,Summer,NL,-0.312,-0.292,0.234,0.07
+slp Azores,Summer,outside NL,-0.113,-0.097,0.139,-0.101
+slp Azores,Autumn,NL,-0.087,-0.08,0.162,-0.184
+slp Azores,Autumn,outside NL,0.108,0.023,0.093,-0.259
+slp Europe,Annual,NL,-0.228,-0.222,0.055,0.025
+slp Europe,Annual,outside NL,-0.244,-0.207,-0.082,0.17
+slp Europe,Winter,NL,-0.239,-0.237,0.081,0.065
+slp Europe,Winter,outside NL,-0.247,-0.295,0.113,0.089
+slp Europe,Spring,NL,0.075,0.077,-0.087,-0.117
+slp Europe,Spring,outside NL,-0.125,-0.067,-0.092,0.084
+slp Europe,Summer,NL,0.314,0.305,-0.07,-0.083
+slp Europe,Summer,outside NL,0.152,0.109,-0.116,0.018
+slp Europe,Autumn,NL,-0.267,-0.265,0.125,0.083
+slp Europe,Autumn,outside NL,-0.331,-0.258,0.106,0.14
+slp Iceland,Annual,NL,-0.591,-0.571,0.249,0.307
+slp Iceland,Annual,outside NL,-0.697,-0.59,0.287,0.331
+slp Iceland,Winter,NL,-0.645,-0.637,0.29,0.014
+slp Iceland,Winter,outside NL,-0.611,-0.522,0.198,-0.017
+slp Iceland,Spring,NL,-0.49,-0.476,0.185,0.325
+slp Iceland,Spring,outside NL,-0.523,-0.438,0.114,0.304
+slp Iceland,Summer,NL,-0.226,-0.23,-0.098,0.304
+slp Iceland,Summer,outside NL,-0.43,-0.297,0.123,0.426
+slp Iceland,Autumn,NL,-0.533,-0.51,0.217,0.394
+slp Iceland,Autumn,outside NL,-0.719,-0.532,0.364,0.483
+slp NW Europe,Annual,NL,-0.02,-0.016,-0.046,-0.041
+slp NW Europe,Annual,outside NL,-0.014,0.009,-0.158,0.109
+slp NW Europe,Winter,NL,-0.095,-0.093,-0.04,0.082
+slp NW Europe,Winter,outside NL,-0.091,-0.143,0.01,0.069
+slp NW Europe,Spring,NL,0.111,0.115,-0.09,-0.078
+slp NW Europe,Spring,outside NL,-0.026,0.017,-0.112,0.131
+slp NW Europe,Summer,NL,0.309,0.294,-0.049,-0.053
+slp NW Europe,Summer,outside NL,0.235,0.138,-0.182,0.007
+slp NW Europe,Autumn,NL,-0.201,-0.175,0.085,0.023
+slp NW Europe,Autumn,outside NL,-0.242,-0.196,0.053,0.068
+soilw Europe,Annual,NL,-0.317,-0.304,0.184,0.178
+soilw Europe,Annual,outside NL,-0.175,-0.175,0.075,-0.039
+soilw Europe,Winter,NL,-0.123,-0.123,0.277,0.046
+soilw Europe,Winter,outside NL,-0.108,-0.086,0.139,0.012
+soilw Europe,Spring,NL,-0.406,-0.404,0.243,0.298
+soilw Europe,Spring,outside NL,-0.259,-0.236,0.175,0.117
+soilw Europe,Summer,NL,-0.355,-0.32,0.09,-0.009
+soilw Europe,Summer,outside NL,-0.161,-0.135,0.099,-0.192
+soilw Europe,Autumn,NL,-0.274,-0.252,0.109,0.145
+soilw Europe,Autumn,outside NL,-0.226,-0.202,0.12,0.051
+soilw NW Europe,Annual,NL,-0.006,0.007,0.061,0.184
+soilw NW Europe,Annual,outside NL,0.092,0.057,0.013,0.015
+soilw NW Europe,Winter,NL,0.167,0.177,0.071,0.04
+soilw NW Europe,Winter,outside NL,0.122,0.145,0.004,0.023
+soilw NW Europe,Spring,NL,-0.119,-0.121,-0.004,0.192
+soilw NW Europe,Spring,outside NL,0.011,-0.019,-0.001,0.069
+soilw NW Europe,Summer,NL,-0.327,-0.315,0.211,-0.076
+soilw NW Europe,Summer,outside NL,-0.089,-0.088,0.126,-0.257
+soilw NW Europe,Autumn,NL,-0.24,-0.223,0.155,0.126
+soilw NW Europe,Autumn,outside NL,-0.216,-0.173,0.218,0.107
+sst Atlantic,Annual,NL,-0.096,-0.086,0.127,0.159
+sst Atlantic,Annual,outside NL,-0.197,-0.166,0.107,0.195
+sst Atlantic,Winter,NL,0.165,0.16,-0.242,-0.13
+sst Atlantic,Winter,outside NL,0.074,0.055,-0.206,-0.053
+sst Atlantic,Spring,NL,-0.125,-0.113,0.158,0.002
+sst Atlantic,Spring,outside NL,-0.171,-0.158,0.018,0.044
+sst Atlantic,Summer,NL,0.132,0.143,-0.255,-0.016
+sst Atlantic,Summer,outside NL,0.031,0.044,-0.136,0.043
+sst Atlantic,Autumn,NL,-0.004,0.017,0.187,0.167
+sst Atlantic,Autumn,outside NL,-0.12,-0.044,0.193,0.224
+sst NE Atlantic,Annual,NL,-0.022,-0.027,0.112,0.015
+sst NE Atlantic,Annual,outside NL,-0.208,-0.156,0.157,0.166
+sst NE Atlantic,Winter,NL,-0.034,-0.043,-0.091,0.058
+sst NE Atlantic,Winter,outside NL,-0.075,-0.049,-0.016,0.078
+sst NE Atlantic,Spring,NL,0.107,0.091,0.216,-0.173
+sst NE Atlantic,Spring,outside NL,-0.199,-0.139,0.262,-0.059
+sst NE Atlantic,Summer,NL,0.086,0.08,-0.252,0.178
+sst NE Atlantic,Summer,outside NL,-0.177,-0.124,-0.077,0.328
+sst NE Atlantic,Autumn,NL,-0.08,-0.063,0.05,0.19
+sst NE Atlantic,Autumn,outside NL,-0.332,-0.237,0.13,0.324
+sst North Sea,Annual,NL,0.875,0.861,-0.372,-0.303
+sst North Sea,Annual,outside NL,0.71,0.628,-0.243,-0.096
+sst North Sea,Winter,NL,0.76,0.758,-0.34,-0.206
+sst North Sea,Winter,outside NL,0.788,0.653,-0.326,-0.208
+sst North Sea,Spring,NL,0.808,0.786,-0.413,-0.274
+sst North Sea,Spring,outside NL,0.715,0.553,-0.264,-0.214
+sst North Sea,Summer,NL,0.759,0.753,-0.316,-0.398
+sst North Sea,Summer,outside NL,0.665,0.433,-0.331,-0.283
+sst North Sea,Autumn,NL,0.75,0.721,-0.368,-0.303
+sst North Sea,Autumn,outside NL,0.594,0.558,-0.316,-0.235
+sst North Sea core,Annual,NL,0.866,0.852,-0.37,-0.311
+sst North Sea core,Annual,outside NL,0.7,0.618,-0.239,-0.103
+sst North Sea core,Winter,NL,0.753,0.751,-0.335,-0.211
+sst North Sea core,Winter,outside NL,0.78,0.645,-0.321,-0.209
+sst North Sea core,Spring,NL,0.808,0.787,-0.406,-0.282
+sst North Sea core,Spring,outside NL,0.711,0.553,-0.257,-0.223
+sst North Sea core,Summer,NL,0.742,0.737,-0.307,-0.385
+sst North Sea core,Summer,outside NL,0.644,0.41,-0.316,-0.275
+sst North Sea core,Autumn,NL,0.739,0.709,-0.377,-0.298
+sst North Sea core,Autumn,outside NL,0.579,0.547,-0.32,-0.233
+uwnd Europe,Annual,NL,0.432,0.431,-0.241,0.002
+uwnd Europe,Annual,outside NL,0.458,0.368,-0.231,-0.03
+uwnd Europe,Winter,NL,0.607,0.61,-0.242,-0.145
+uwnd Europe,Winter,outside NL,0.598,0.478,-0.199,-0.19
+uwnd Europe,Spring,NL,0.141,0.147,-0.196,0.125
+uwnd Europe,Spring,outside NL,0.283,0.196,-0.271,0.059
+uwnd Europe,Summer,NL,-0.345,-0.332,0.175,0.271
+uwnd Europe,Summer,outside NL,-0.333,-0.209,0.127,0.24
+uwnd Europe,Autumn,NL,0.055,0.081,0.012,-0.096
+uwnd Europe,Autumn,outside NL,0.102,0.022,-0.023,-0.103
+uwnd NW Europe,Annual,NL,0.39,0.392,-0.241,0.066
+uwnd NW Europe,Annual,outside NL,0.324,0.281,-0.121,-0.009
+uwnd NW Europe,Winter,NL,0.756,0.759,-0.306,-0.184
+uwnd NW Europe,Winter,outside NL,0.694,0.56,-0.269,-0.205
+uwnd NW Europe,Spring,NL,0.029,0.046,-0.03,0.055
+uwnd NW Europe,Spring,outside NL,0.141,0.092,-0.08,-0.021
+uwnd NW Europe,Summer,NL,-0.761,-0.736,0.363,0.344
+uwnd NW Europe,Summer,outside NL,-0.697,-0.476,0.425,0.289
+uwnd NW Europe,Autumn,NL,0.188,0.218,-0.113,-0.005
+uwnd NW Europe,Autumn,outside NL,0.173,0.099,-0.1,-0.005
+vwnd Europe,Annual,NL,0.406,0.378,-0.13,-0.279
+vwnd Europe,Annual,outside NL,0.562,0.448,-0.218,-0.366
+vwnd Europe,Winter,NL,0.309,0.304,-0.098,-0.097
+vwnd Europe,Winter,outside NL,0.347,0.226,-0.077,-0.059
+vwnd Europe,Spring,NL,0.327,0.33,-0.141,-0.241
+vwnd Europe,Spring,outside NL,0.44,0.358,-0.123,-0.341
+vwnd Europe,Summer,NL,0.188,0.158,0.127,-0.407
+vwnd Europe,Summer,outside NL,0.367,0.237,0.014,-0.469
+vwnd Europe,Autumn,NL,0.485,0.441,-0.134,-0.294
+vwnd Europe,Autumn,outside NL,0.673,0.528,-0.277,-0.379
+vwnd NW Europe,Annual,NL,0.524,0.525,-0.216,-0.219
+vwnd NW Europe,Annual,outside NL,0.648,0.526,-0.246,-0.334
+vwnd NW Europe,Winter,NL,0.625,0.621,-0.248,-0.253
+vwnd NW Europe,Winter,outside NL,0.624,0.519,-0.208,-0.231
+vwnd NW Europe,Spring,NL,0.29,0.302,-0.194,-0.147
+vwnd NW Europe,Spring,outside NL,0.448,0.361,-0.215,-0.336
+vwnd NW Europe,Summer,NL,-0.333,-0.343,0.215,-0.103
+vwnd NW Europe,Summer,outside NL,-0.246,-0.19,0.254,-0.093
+vwnd NW Europe,Autumn,NL,0.6,0.548,-0.189,-0.279
+vwnd NW Europe,Autumn,outside NL,0.712,0.56,-0.305,-0.285
